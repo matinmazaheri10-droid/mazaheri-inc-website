@@ -17,6 +17,16 @@
 .directory-card .placeholder{border:1px dashed #465365;background:#0d1219;min-height:105px;display:grid;place-items:center;color:#758397;font-size:11px;letter-spacing:.08em}
 .directory-card .btn{align-self:flex-start;margin-top:18px}
 .directory-note{color:var(--muted);font-size:11px;line-height:1.9;margin-top:18px}
+.request-panel{background:#111821;border:1px solid var(--line);padding:34px;max-width:760px}
+.request-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.request-field{display:flex;flex-direction:column;gap:8px}
+.request-field.full{grid-column:1/-1}
+.request-field label{font-size:11px;color:#c5ccd5}
+.request-field input,.request-field select,.request-field textarea{width:100%;background:#090d13;border:1px solid #303b49;color:var(--ink);padding:13px;font:inherit;font-size:13px;border-radius:2px;outline:none}
+.request-field input:focus,.request-field select:focus,.request-field textarea:focus{border-color:var(--blue)}
+.request-field textarea{min-height:100px;resize:vertical}
+.request-submit{margin-top:20px;background:var(--ink);color:#090b0f;border:0;padding:15px 20px;font:600 11px Manrope;letter-spacing:.08em}
+@media(max-width:520px){.request-panel{padding:22px 16px}.request-grid{grid-template-columns:1fr}.request-field.full{grid-column:auto}}
 @media(max-width:800px){.directory{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.directory{grid-template-columns:1fr}}
 body.fa .hero h1,body.fa .sectionhead h2,body.fa .about h2,body.fa .contact h2{font-family:'Vazirmatn';letter-spacing:0;line-height:1.3}body.fa .hero p,body.fa .sectionhead p,body.fa .about p,body.fa .contact p{line-height:2}
@@ -48,7 +58,7 @@ body.fa .hero h1,body.fa .sectionhead h2,body.fa .about h2,body.fa .contact h2{f
 <section class="wrap section" id="classes">
  <div class="sectionhead"><div><div class="eyebrow">01 / TRAIN WITH US</div><h2 data-en="UPCOMING CLASSES" data-fa="کلاس‌های ورزشی">UPCOMING CLASSES</h2></div><p data-en="Explore classes led by different specialist coaches at our partner venues. Class details, schedules and availability will be published here." data-fa="کلاس‌های مربیان با تخصص‌های مختلف را در مکان‌های همکار بررسی کنید. جزئیات کلاس‌ها، برنامه زمانی و ظرفیت در این بخش قرار می‌گیرد.">Explore classes led by different specialist coaches at our partner venues. Class details, schedules and availability will be published here.</p></div>
  <div class="directory">
-  <article class="directory-card"><span class="num">CLASS / 01</span><div><h3 data-en="Class name to be announced" data-fa="نام کلاس اعلام خواهد شد">Class name to be announced</h3><p data-en="Coach: To be assigned" data-fa="مربی: در انتظار تکمیل اطلاعات">Coach: To be assigned</p><p data-en="Venue, schedule and level: To be announced" data-fa="مکان، زمان و سطح کلاس: متعاقباً اعلام می‌شود">Venue, schedule and level: To be announced</p></div><a class="btn" href="#contact" data-en="Request information ↗" data-fa="درخواست اطلاعات ↗">Request information ↗</a></article>
+  <article class="directory-card"><span class="num">CLASS / 01</span><div><h3 data-en="Class name to be announced" data-fa="نام کلاس اعلام خواهد شد">Class name to be announced</h3><p data-en="Coach: To be assigned" data-fa="مربی: در انتظار تکمیل اطلاعات">Coach: To be assigned</p><p data-en="Venue, schedule and level: To be announced" data-fa="مکان، زمان و سطح کلاس: متعاقباً اعلام می‌شود">Venue, schedule and level: To be announced</p></div><a class="btn" href="#register" data-en="Request registration ↗" data-fa="درخواست ثبت‌نام ↗">Request registration ↗</a></article>
   <article class="directory-card"><span class="num">CLASS / 02</span><div><h3 data-en="Class name to be announced" data-fa="نام کلاس اعلام خواهد شد">Class name to be announced</h3><p data-en="Coach: To be assigned" data-fa="مربی: در انتظار تکمیل اطلاعات">Coach: To be assigned</p><p data-en="Venue, schedule and level: To be announced" data-fa="مکان، زمان و سطح کلاس: متعاقباً اعلام می‌شود">Venue, schedule and level: To be announced</p></div><a class="btn" href="#contact" data-en="Request information ↗" data-fa="درخواست اطلاعات ↗">Request information ↗</a></article>
   <article class="directory-card"><span class="num">CLASS / 03</span><div><h3 data-en="Class name to be announced" data-fa="نام کلاس اعلام خواهد شد">Class name to be announced</h3><p data-en="Coach: To be assigned" data-fa="مربی: در انتظار تکمیل اطلاعات">Coach: در انتظار تکمیل اطلاعات</p><p data-en="Venue, schedule and level: To be announced" data-fa="مکان، زمان و سطح کلاس: متعاقباً اعلام می‌شود">Venue, schedule and level: To be announced</p></div><a class="btn" href="#contact" data-en="Request information ↗" data-fa="درخواست اطلاعات ↗">Request information ↗</a></article>
  </div>
@@ -100,7 +110,20 @@ body.fa .hero h1,body.fa .sectionhead h2,body.fa .about h2,body.fa .contact h2{f
  </div>
  <p class="note" data-en="Store preview only. Secure checkout, order management and digital delivery require a payment provider and a connected backend." data-fa="این نسخه پیش‌نمایش فروشگاه است. پرداخت امن، مدیریت سفارش و تحویل دیجیتال به درگاه پرداخت و بک‌اند متصل نیاز دارد.">Store preview only. Secure checkout, order management and digital delivery require a payment provider and a connected backend.</p>
 </section>
-<section class="wrap section" id="contact"><div class="contact"><div><div class="eyebrow">05 / LET'S WORK TOGETHER</div><h2 data-en="MAKE YOUR NEXT<br>MOVE COUNT." data-fa="حرکت بعدی‌ات را<br>هدفمند انجام بده.">MAKE YOUR NEXT<br>MOVE COUNT.</h2><p data-en="For class enquiries, registration requests, coaching and partnerships." data-fa="برای پرس‌وجو درباره کلاس‌ها، درخواست ثبت‌نام، همکاری با مربیان و مجموعه‌های ورزشی.">For coaching, production, collaborations and digital projects.</p></div><a class="btn primary" href="mailto:hello@mazaheri.example" data-en="Start a conversation ↗" data-fa="شروع گفتگو ↗">Start a conversation ↗</a></div></section>
+<section class="wrap section" id="register">
+ <div class="sectionhead"><div><div class="eyebrow">04 / REGISTRATION REQUEST</div><h2 data-en="REQUEST A PLACE" data-fa="درخواست ثبت‌نام">REQUEST A PLACE</h2></div><p data-en="Send us your details and the class you are interested in. Our team will contact you on WhatsApp to confirm availability, schedule and final registration." data-fa="اطلاعات و کلاس موردنظرت را ارسال کن. برای بررسی ظرفیت، زمان‌بندی و نهایی‌کردن ثبت‌نام از طریق واتساپ با تو هماهنگ می‌کنیم.">Send us your details and the class you are interested in. Our team will contact you on WhatsApp to confirm availability, schedule and final registration.</p></div>
+ <form class="request-panel" id="registrationForm">
+  <div class="request-grid">
+   <div class="request-field"><label for="studentName" data-en="Full name" data-fa="نام و نام خانوادگی">Full name</label><input id="studentName" name="studentName" required autocomplete="name" placeholder="Your name"></div>
+   <div class="request-field"><label for="studentPhone" data-en="Your mobile number" data-fa="شماره تماس شما">Your mobile number</label><input id="studentPhone" name="studentPhone" required inputmode="tel" autocomplete="tel" placeholder="09xxxxxxxxx"></div>
+   <div class="request-field full"><label for="classChoice" data-en="Class of interest" data-fa="کلاس موردنظر">Class of interest</label><select id="classChoice" name="classChoice" required><option value="" data-en="Select a class" data-fa="انتخاب کلاس">Select a class</option><option value="Class 01">Class 01</option><option value="Class 02">Class 02</option><option value="Class 03">Class 03</option><option value="Need guidance">Not sure / Need guidance</option></select></div>
+   <div class="request-field full"><label for="requestNote" data-en="Additional details (optional)" data-fa="توضیحات تکمیلی (اختیاری)">Additional details (optional)</label><textarea id="requestNote" name="requestNote" placeholder="Preferred days, experience level, questions..."></textarea></div>
+  </div>
+  <button class="request-submit" type="submit" data-en="SEND REQUEST VIA WHATSAPP ↗" data-fa="ارسال درخواست در واتساپ ↗">SEND REQUEST VIA WHATSAPP ↗</button>
+  <p class="directory-note" data-en="This is a registration request, not an instant booking. Your place is confirmed only after our team contacts you." data-fa="این فرم درخواست ثبت‌نام است و رزرو قطعی محسوب نمی‌شود. جای شما پس از هماهنگی و تأیید مجموعه نهایی خواهد شد.">This is a registration request, not an instant booking. Your place is confirmed only after our team contacts you.</p>
+ </form>
+</section>
+<section class="wrap section" id="contact"><div class="contact"><div><div class="eyebrow">05 / LET'S WORK TOGETHER</div><h2 data-en="MAKE YOUR NEXT<br>MOVE COUNT." data-fa="حرکت بعدی‌ات را<br>هدفمند انجام بده.">MAKE YOUR NEXT<br>MOVE COUNT.</h2><p data-en="For class enquiries, registration requests, coaching and partnerships." data-fa="برای پرس‌وجو درباره کلاس‌ها، درخواست ثبت‌نام، همکاری با مربیان و مجموعه‌های ورزشی.">For coaching, production, collaborations and digital projects.</p></div><a class="btn primary" href="https://wa.me/989357370926" target="_blank" rel="noopener" data-en="Start a conversation ↗" data-fa="شروع گفتگو ↗">Start a conversation ↗</a></div></section>
 </main>
 <footer class="wrap footer"><span>© 2026 MAZAHERI INC.</span><span>SPORTS · PERFORMANCE · CREATIVE</span><span data-en="DESIGNED TO MOVE FORWARD" data-fa="طراحی‌شده برای حرکت رو به جلو">DESIGNED TO MOVE FORWARD</span></footer>
 <script>
@@ -108,5 +131,17 @@ const langBtn=document.getElementById('lang');
 function setLang(lang){document.body.classList.toggle('fa',lang==='fa');document.documentElement.lang=lang;document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=el.dataset[lang]});langBtn.textContent=lang==='en'?'FA / فارسی':'EN / English';}
 langBtn.addEventListener('click',()=>setLang(document.documentElement.lang==='en'?'fa':'en'));
 document.querySelectorAll('.buy').forEach(b=>b.addEventListener('click',()=>alert(document.documentElement.lang==='fa'?'فروشگاه در حال آماده‌سازی است. برای فعال‌سازی خرید باید محصول، قیمت و درگاه پرداخت متصل شوند.':'The store is being prepared. Products, pricing and a payment gateway must be connected to enable checkout.')));
+document.getElementById('registrationForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const name=document.getElementById('studentName').value.trim();
+ const phone=document.getElementById('studentPhone').value.trim();
+ const choice=document.getElementById('classChoice').value;
+ const note=document.getElementById('requestNote').value.trim();
+ const fa=document.documentElement.lang==='fa';
+ const message=fa
+  ? 'درخواست ثبت‌نام MAZAHERI INC.%0Aنام: '+encodeURIComponent(name)+'%0Aشماره تماس: '+encodeURIComponent(phone)+'%0Aکلاس موردنظر: '+encodeURIComponent(choice)+'%0Aتوضیحات: '+encodeURIComponent(note||'ندارد')
+  : 'MAZAHERI INC. registration request%0AName: '+encodeURIComponent(name)+'%0APhone: '+encodeURIComponent(phone)+'%0AClass: '+encodeURIComponent(choice)+'%0ANotes: '+encodeURIComponent(note||'None');
+ window.open('https://wa.me/989357370926?text='+message,'_blank','noopener');
+});
 </script>
 </body></html>
