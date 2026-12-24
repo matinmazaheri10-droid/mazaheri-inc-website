@@ -91,6 +91,44 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 @media(prefers-reduced-motion:no-preference){.heroart .athlete-man{animation:athleteDrift 8s ease-in-out infinite alternate}.heroart .athlete-woman{animation:athleteDrift 9s ease-in-out infinite alternate-reverse}.artline{animation:lineDrift 14s ease-in-out infinite alternate}}
 @keyframes athleteDrift{from{translate:0 0}to{translate:0 -10px}}
 @keyframes lineDrift{from{transform:rotate(31deg) translateX(-8px)}to{transform:rotate(35deg) translateX(8px)}}
+
+/* Compact Apple-inspired scroll story */
+.hero{padding:48px 0 42px;gap:32px}.heroart{height:430px}
+.section{padding:62px 0}
+.scroll-experience{height:132vh;position:relative;margin:0;isolation:isolate}
+.experience-stage{--p:0;position:sticky;top:0;height:100svh;min-height:520px;max-height:820px;overflow:hidden;background:linear-gradient(180deg,#211108 0%,#120d09 55%,#0b1209 100%);transition:background .15s linear}
+.experience-glow{position:absolute;inset:-10%;background:radial-gradient(ellipse at 70% 20%,rgba(255,103,0,.4),transparent 40%),radial-gradient(ellipse at 22% 85%,rgba(177,255,0,.12),transparent 40%);opacity:calc(1 - var(--p)*.35);transition:opacity .1s}
+.experience-stage:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#090b09cc,transparent 58%,#090b0966),linear-gradient(0deg,#090b09aa,transparent 42%)}
+.experience-top{position:absolute;z-index:5;top:28px;left:5vw;right:5vw;display:flex;justify-content:space-between;font:700 11px Manrope;letter-spacing:.18em;color:#ffffffb8}
+.experience-count{color:var(--lime)}
+.experience-athlete{position:absolute;z-index:1;bottom:-6%;width:30%;height:88%;opacity:.64;filter:drop-shadow(0 10px 35px #000b)}
+.experience-athlete:before{content:"";position:absolute;top:1%;left:36%;width:28%;aspect-ratio:1;border-radius:50%;background:linear-gradient(130deg,#d0c6b5,#34342e 65%,#111)}
+.experience-athlete:after{content:"";position:absolute;top:22%;left:13%;width:74%;height:70%;border-radius:38% 38% 8% 8%;background:linear-gradient(100deg,#a39a87,#292a25 54%,#b1a58d);clip-path:polygon(25% 0,75% 0,100% 20%,83% 44%,75% 100%,25% 100%,17% 44%,0 20%)}
+.exp-man{left:8%;transform:scale(1.05);transform-origin:bottom center}
+.exp-woman{right:7%;transform:scale(.94);transform-origin:bottom center;opacity:.72}
+.exp-woman:after{background:linear-gradient(100deg,#c1aa91,#28251f 55%,#b9a58b);clip-path:polygon(30% 0,70% 0,88% 18%,78% 45%,72% 100%,28% 100%,22% 45%,12% 18%)}
+.experience-equipment{position:absolute;z-index:3;left:43%;top:48%;width:190px;height:24px;transform:translate(-50%,-50%) rotate(calc(-18deg + var(--p)*390deg)) scale(calc(1 + var(--p)*.42));filter:drop-shadow(0 0 24px #ff760055)}
+.equipment-bar{position:absolute;top:9px;left:0;right:0;height:7px;border-radius:8px;background:linear-gradient(90deg,#555,#d9d4c8,#555)}
+.equipment-weight{position:absolute;left:22px;top:-25px;width:28px;height:56px;border-radius:7px;background:linear-gradient(90deg,#20221e,#aaa99d,#282a24);box-shadow:115px 0 0 #252720,115px 0 0 2px #8b8b7b}
+.experience-copy{position:absolute;z-index:4;left:12%;top:27%;width:min(440px,44vw);opacity:0;transform:translateY(24px) scale(.98);transition:opacity .25s,transform .35s}
+.exp-copy-one{opacity:1;transform:none}
+.experience-copy h2{font:800 clamp(48px,7vw,92px)/.95 Manrope;letter-spacing:-.07em;margin:20px 0;color:#fff}
+.experience-copy p{color:#d1d1c9;font-size:15px;line-height:1.9}
+.experience-copy .eyebrow{color:var(--orange)}
+.experience-progress{position:absolute;z-index:6;bottom:25px;left:5vw;right:5vw;height:2px;background:#ffffff30}
+.experience-progress i{display:block;width:calc(var(--p)*100%);height:100%;background:linear-gradient(90deg,var(--orange),var(--lime))}
+.experience-stage[data-step="2"]{background:linear-gradient(180deg,#1b170b,#10150b 55%,#101b09)}
+.experience-stage[data-step="3"]{background:linear-gradient(180deg,#101b08,#0b1309 55%,#0b150b)}
+.experience-stage[data-step="2"] .experience-glow{opacity:.55;background:radial-gradient(ellipse at 50% 20%,#c2ff003f,transparent 48%),radial-gradient(ellipse at 20% 85%,#ff76001f,transparent 38%)}
+.experience-stage[data-step="3"] .experience-glow{opacity:.8;background:radial-gradient(ellipse at 70% 15%,#b7ff0055,transparent 45%)}
+.experience-stage[data-step="2"] .exp-copy-one,.experience-stage[data-step="3"] .exp-copy-one{opacity:0;transform:translateY(-18px)}
+.experience-stage[data-step="2"] .exp-copy-two,.experience-stage[data-step="3"] .exp-copy-two{opacity:1;transform:none}
+.experience-stage[data-step="3"] .exp-copy-two{opacity:0;transform:translateY(-18px)}
+.experience-stage[data-step="3"] .exp-copy-three{opacity:1;transform:none}
+.experience-stage[data-step="2"] .experience-equipment{filter:drop-shadow(0 0 28px #b7ff0066)}
+.experience-stage[data-step="3"] .experience-equipment{filter:drop-shadow(0 0 32px #b7ff0088)}
+@media(max-width:700px){.hero{padding:35px 0 28px}.heroart{height:320px}.scroll-experience{height:118vh}.experience-stage{min-height:560px}.experience-athlete{width:44%;height:65%;opacity:.52}.exp-man{left:-2%}.exp-woman{right:-3%}.experience-copy{left:8%;top:26%;width:75vw}.experience-copy h2{font-size:clamp(48px,13vw,72px)}.experience-equipment{left:50%;top:66%;width:145px}.experience-top{top:18px}.experience-progress{bottom:16px}}
+@media(prefers-reduced-motion:reduce){.experience-copy,.experience-stage,.experience-equipment{transition:none!important}}
 </style>
 </head>
 <body class="fa">
@@ -109,7 +147,21 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
  </div>
  <div class="heroart" aria-label="فضای ورزشی با دو ورزشکار"><div class="artline"></div><div class="artline two"></div><div class="athlete athlete-man" aria-hidden="true"></div><div class="athlete athlete-woman" aria-hidden="true"></div><div class="dumbbell" aria-hidden="true"></div><div class="artlabel">SPORT / PERFORMANCE / ENERGY — 01</div></div>
 </section>
-<div class="wrap stats">
+
+<section class="scroll-experience" id="experience" aria-label="MAZAHERI INC. training experience">
+ <div class="experience-stage" id="experienceStage">
+  <div class="experience-glow"></div>
+  <div class="experience-top"><span>MAZAHERI INC.</span><span class="experience-count">01 — 03</span></div>
+  <div class="experience-athlete exp-man" aria-hidden="true"></div>
+  <div class="experience-athlete exp-woman" aria-hidden="true"></div>
+  <div class="experience-equipment" aria-hidden="true"><div class="equipment-bar"></div><div class="equipment-weight"></div></div>
+  <div class="experience-copy exp-copy-one"><span class="eyebrow" data-en="01 / IGNITE" data-fa="۰۱ / شروع پرقدرت">۰۱ / شروع پرقدرت</span><h2 data-en="FIND YOUR<br>POWER." data-fa="قدرتت رو<br>بیدار کن.">قدرتت رو<br>بیدار کن.</h2><p data-en="Every rep starts with a decision." data-fa="هر تکرار، شروع یک قدم قوی‌تره.">هر تکرار، شروع یک قدم قوی‌تره.</p></div>
+  <div class="experience-copy exp-copy-two"><span class="eyebrow" data-en="02 / BUILD" data-fa="۰۲ / ساختن">۰۲ / ساختن</span><h2 data-en="MOVE WITH<br>PURPOSE." data-fa="هدفمند<br>حرکت کن.">هدفمند<br>حرکت کن.</h2><p data-en="Strength, skill and consistency — built together." data-fa="قدرت، مهارت و استمرار؛ قدم‌به‌قدم ساخته می‌شن.">قدرت، مهارت و استمرار؛ قدم‌به‌قدم ساخته می‌شن.</p></div>
+  <div class="experience-copy exp-copy-three"><span class="eyebrow" data-en="03 / PERFORM" data-fa="۰۳ / عملکرد">۰۳ / عملکرد</span><h2 data-en="BECOME<br>STRONGER." data-fa="نسخه قوی‌تر<br>خودت باش.">نسخه قوی‌تر<br>خودت باش.</h2><p data-en="Train smart. Perform beyond." data-fa="هوشمندانه تمرین کن؛ فراتر از قبل عمل کن.">هوشمندانه تمرین کن؛ فراتر از قبل عمل کن.</p><a class="btn primary" href="#classes" data-en="Explore classes ↗" data-fa="دیدن کلاس‌ها ↗">دیدن کلاس‌ها ↗</a></div>
+  <div class="experience-progress"><i></i></div>
+ </div>
+</section>
+\n<div class="wrap stats">
  <div class="stat"><b>01</b><span data-en="Performance" data-fa="عملکرد ورزشی">Performance</span></div>
  <div class="stat"><b>02</b><span data-en="Sports media" data-fa="رسانه ورزشی">Sports media</span></div>
  <div class="stat"><b>03</b><span data-en="Digital solutions" data-fa="راهکارهای دیجیتال">Digital solutions</span></div>
@@ -221,5 +273,22 @@ document.getElementById('registrationForm').addEventListener('submit',function(e
   : 'MAZAHERI INC. registration request%0AName: '+encodeURIComponent(name)+'%0APhone: '+encodeURIComponent(phone)+'%0AClass: '+encodeURIComponent(choice)+'%0ANotes: '+encodeURIComponent(note||'None');
  window.open('https://wa.me/989357370926?text='+message,'_blank','noopener');
 });
+
+const experience=document.getElementById('experience');
+const experienceStage=document.getElementById('experienceStage');
+if(experience&&experienceStage){
+ let scheduled=false;
+ const updateExperience=()=>{
+  const rect=experience.getBoundingClientRect();
+  const travel=Math.max(1,experience.offsetHeight-window.innerHeight);
+  const p=Math.max(0,Math.min(1,-rect.top/travel));
+  experienceStage.style.setProperty('--p',p.toFixed(3));
+  experienceStage.dataset.step=p<.34?'1':p<.69?'2':'3';
+  scheduled=false;
+ };
+ window.addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(updateExperience)}},{passive:true});
+ window.addEventListener('resize',updateExperience);
+ updateExperience();
+}
 </script>
 </body></html>
