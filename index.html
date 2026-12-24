@@ -201,6 +201,26 @@ body[data-page="inner"] .menu{display:none}
  body[data-page="inner"] main>section.is-page{padding:22px 0 35px}
  body[data-page="inner"] .reelcard iframe{height:260px}
 }
+
+/* Header is part of the one-screen landing canvas; internal pages retain a compact bar */
+#innerNav{display:flex;position:absolute;top:0;left:0;right:0;z-index:20;padding:0 24px;border:0;background:linear-gradient(180deg,#050806c9,transparent)}
+#innerNav .brand{color:#fff;text-shadow:0 2px 8px #000}
+#innerNav .links{color:#fff}
+#innerNav .links a{color:#fff;text-shadow:0 2px 8px #000}
+#innerNav .lang,#innerNav .menu{border-color:#b7ff00;color:#fff;background:#090d09a8}
+#innerNav .navright:before{display:none!important}
+#innerNav .inner-page-title{display:none}
+main[data-page="home"]>:not(#home-artboard){display:none!important}
+body[data-page="home"] .footer{display:none!important}
+body[data-page="inner"] #innerNav{position:relative;background:#090d09;border-bottom:1px solid #b7ff0040;padding:0}
+body[data-page="inner"] #innerNav .inner-page-title{display:block;color:var(--lime);font-size:12px;margin-inline-end:12px}
+body[data-page="inner"] #innerNav .navright{gap:14px}
+body[data-page="inner"] #innerNav .links a.active{color:var(--lime)}
+@media(max-width:800px){
+ #innerNav{padding:0 16px}
+ #innerNav .links{background:#090d09ee}
+ body[data-page="inner"] #innerNav{padding:0 16px}
+}
 </style>
 </head>
 <body class="fa">
