@@ -129,15 +129,94 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 .experience-stage[data-step="3"] .experience-equipment{filter:drop-shadow(0 0 32px #b7ff0088)}
 @media(max-width:700px){.hero{padding:35px 0 28px}.heroart{height:320px}.scroll-experience{height:118vh}.experience-stage{min-height:560px}.experience-athlete{width:44%;height:65%;opacity:.52}.exp-man{left:-2%}.exp-woman{right:-3%}.experience-copy{left:8%;top:26%;width:75vw}.experience-copy h2{font-size:clamp(48px,13vw,72px)}.experience-equipment{left:50%;top:66%;width:145px}.experience-top{top:18px}.experience-progress{bottom:16px}}
 @media(prefers-reduced-motion:reduce){.experience-copy,.experience-stage,.experience-equipment{transition:none!important}}
+
+/* Compact multi-page experience: homepage is one fixed-height visual canvas */
+html,body{min-height:100%;scroll-behavior:auto}
+body{background:#070a08}
+#innerNav{display:none}
+main[data-page="home"]{display:block;height:calc(100svh - 12px);min-height:620px;overflow:hidden;position:relative}
+main[data-page="home"]>section:not(#home-artboard){display:none!important}
+#home-artboard{display:block!important;position:relative;width:100%;height:100%;max-width:1600px;margin:0 auto;overflow:hidden;background:#090d09}
+.home-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%;filter:brightness(.34) saturate(.8);transform:scale(1.02)}
+.home-shade{position:absolute;inset:0;background:linear-gradient(90deg,#050806d9 0%,#080b08a8 42%,#05080666 100%),linear-gradient(180deg,#b7ff0029 0%,transparent 34%,#ff6a003d 100%)}
+.home-title{position:absolute;left:50%;top:12%;width:min(600px,48%);transform:translateX(-50%);text-align:center;z-index:2}
+.home-title>span,.home-member small,.home-samples>span{font-size:10px;letter-spacing:.18em;color:#c5ff00;font-weight:800}
+.home-title h1{font:900 clamp(42px,6.6vw,88px)/1.04 Manrope;letter-spacing:-.06em;margin:15px 0;color:#fff;text-shadow:0 6px 24px #000}
+body.fa .home-title h1{font-family:'Lalezar','Estedad',sans-serif;letter-spacing:0;line-height:1.35}
+.home-title p{font-size:12px;letter-spacing:.1em;color:#f5f5ee}
+.home-title .btn{margin-top:12px;min-width:145px;border-radius:28px}
+.home-member{position:absolute;left:5.5%;bottom:13%;width:40%;height:29%;display:flex;align-items:stretch;overflow:hidden;border:1px solid #b7ff0070;border-radius:12px;background:linear-gradient(110deg,#090d09f5,#11150ff0);box-shadow:0 18px 55px #0009;z-index:3}
+.home-member img{width:37%;height:100%;object-fit:cover;object-position:center 25%;filter:contrast(1.05) saturate(.8)}
+.home-member>div{padding:18px 20px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.home-member small{color:#ff7b18}
+.home-member strong{font-size:clamp(13px,1.3vw,20px);color:#fff}
+.home-member a{font-size:11px;color:#b7ff00;margin-top:4px}
+.home-samples{position:absolute;right:5.5%;bottom:13%;width:47%;height:29%;padding:16px 18px;border:1px solid #ffffff3b;border-radius:12px;background:linear-gradient(130deg,#080b09ed,#17130ff0);box-shadow:0 18px 55px #0009;z-index:3}
+.home-samples>span{display:block;color:#ff7b18;margin-bottom:12px}
+.home-sample-links{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;height:calc(100% - 27px)}
+.home-sample-links a{display:grid;place-items:center;border:1px solid #ffffff55;border-radius:8px;background:linear-gradient(145deg,#28312a,#111);font:800 22px Manrope;color:#fff;position:relative}
+.home-sample-links a:after{content:"▶";font-size:15px;position:absolute;inset:0;display:grid;place-items:center;border-radius:8px;background:#0005}
+.home-quick{position:absolute;bottom:1.8%;left:4%;right:4%;height:8%;display:grid;grid-template-columns:repeat(4,1fr);z-index:4;border-top:1px solid #ffffff38}
+.home-quick a{display:flex;align-items:center;justify-content:center;gap:12px;color:#fff;font-size:12px;border-right:1px solid #ffffff30}
+.home-quick a:last-child{border:0}.home-quick b{font-size:26px;color:#b7ff00}
+body.fa .home-quick a{direction:rtl;font-family:'Lalezar','Estedad',sans-serif;font-size:15px}
+body.fa .home-title p{letter-spacing:0}
+#innerNav{height:68px;display:none}
+body[data-page="inner"] #innerNav{display:flex}
+body[data-page="inner"] main{height:auto;min-height:calc(100svh - 120px);overflow:visible}
+body[data-page="inner"] main>section{display:none}
+body[data-page="inner"] main>section.is-page{display:block;padding:36px 0 55px}
+body[data-page="inner"] main>#home-artboard{display:none!important}
+body[data-page="inner"] .footer{display:flex}
+body[data-page="inner"] .section{padding:34px 0 55px}
+body[data-page="inner"] .sectionhead{margin-bottom:22px}
+body[data-page="inner"] .reelcard iframe{height:330px}
+body[data-page="inner"] .directory-card{min-height:180px}
+body[data-page="inner"] .nav .brand{font-size:18px}
+body[data-page="inner"] .nav .links{gap:16px}
+body[data-page="inner"] .nav .links a{font-size:11px}
+body[data-page="inner"] .nav .navright:before{content:"";display:block;width:1px;height:24px;background:var(--line)}
+body[data-page="inner"] .menu{display:none}
+@media(max-width:800px){
+ main[data-page="home"]{height:calc(100svh - 6px);min-height:540px}
+ .home-title{top:13%;width:80%}.home-title h1{font-size:clamp(36px,9vw,58px)}
+ .home-member{left:4%;bottom:13%;width:44%;height:25%}.home-member>div{padding:8px}.home-member img{width:34%}
+ .home-samples{right:4%;bottom:13%;width:47%;height:25%;padding:10px}
+ .home-sample-links{gap:5px}.home-sample-links a{font-size:14px}
+ .home-quick{left:2%;right:2%;height:9%}.home-quick a{gap:5px;font-size:9px}.home-quick b{font-size:18px}
+ #innerNav .links{display:none;position:absolute;top:68px;left:0;right:0;background:#0b100b;padding:18px;z-index:20}
+ #innerNav .links.open{display:flex}
+ #innerNav .menu{display:inline-block}
+ body[data-page="inner"] .menu{display:inline-block}
+}
+@media(max-width:520px){
+ main[data-page="home"]{min-height:600px}
+ .home-title{top:12%;width:90%}
+ .home-title h1{font-size:42px}
+ .home-member{left:3%;width:45%;height:24%;bottom:14%}
+ .home-samples{right:3%;width:47%;height:24%;bottom:14%;padding:7px}
+ .home-member>div{gap:4px;padding:7px}.home-member strong{font-size:10px}.home-member a{font-size:9px}
+ .home-member small,.home-samples>span{font-size:8px}
+ .home-quick{height:10%;bottom:1%}.home-quick a{font-size:8px;flex-direction:column;gap:2px}.home-quick b{font-size:18px}
+ body[data-page="inner"] main>section.is-page{padding:22px 0 35px}
+ body[data-page="inner"] .reelcard iframe{height:260px}
+}
 </style>
 </head>
 <body class="fa">
-<header class="wrap nav">
-  <a class="brand" href="#">MAZAHERI INC.<small>SPORTS · PERFORMANCE · CREATIVE</small></a>
-  <nav class="links" id="mainNav" aria-label="Main navigation"><a href="#classes" data-en="Classes" data-fa="کلاس‌ها">Classes</a><a href="#coaches" data-en="Coaches" data-fa="مربی‌ها">Coaches</a><a href="#venues" data-en="Locations" data-fa="مکان‌ها">Locations</a><a href="#services" data-en="Services" data-fa="خدمات">Services</a><a href="#contact" data-en="Contact" data-fa="ارتباط">Contact</a></nav>
+<header class="wrap nav" id="innerNav">
+  <a class="brand" href="#home" data-page-link="home">MAZAHERI INC.<small>SPORTS · PERFORMANCE · CREATIVE</small></a>
+  <nav class="links" id="mainNav" aria-label="Main navigation"><a href="#home" data-page-link="home" data-en="Home" data-fa="خانه">Home</a><a href="#booking" data-page-link="booking" data-en="Online booking" data-fa="رزرو آنلاین">Online booking</a><a href="#coaches" data-page-link="coaches" data-en="Coaches" data-fa="مربی‌ها">Coaches</a><a href="#services" data-page-link="services" data-en="Services" data-fa="خدمات">Services</a><a href="#venues" data-page-link="venues" data-en="Gym" data-fa="باشگاه">Gym</a><a href="#about" data-page-link="about" data-en="About" data-fa="درباره ما">About</a><a href="#contact" data-page-link="contact" data-en="Contact" data-fa="تماس">Contact</a></nav>
   <div class="navright"><button class="menu" id="menuToggle" aria-expanded="false" aria-controls="mainNav">MENU</button><button class="lang" id="lang" type="button">EN / English</button></div>
 </header>
-<main>
+<main id="siteMain" data-page="home"><section id="home-artboard" class="home-artboard" aria-label="MAZAHERI INC. home">
+ <img class="home-photo" src="photo_2026-12-11_15-16-21.jpg" alt="" aria-hidden="true">
+ <div class="home-shade"></div>
+ <div class="home-title"><span>SPORTS · PERFORMANCE · CREATIVE</span><h1 data-en="BUILT FOR<br>PERFORMANCE." data-fa="ورزش، زندگی<br>بهتر.">ورزش، زندگی<br>بهتر.</h1><p data-en="TRAIN · IMPROVE · BE STRONGER" data-fa="تمرین حرفه‌ای · مربی تخصصی · تجربه متفاوت">تمرین حرفه‌ای · مربی تخصصی · تجربه متفاوت</p><a class="btn primary" href="#booking" data-page-link="booking" data-en="START NOW ↗" data-fa="شروع کن ↗">شروع کن ↗</a></div>
+ <div class="home-member"><img src="data:image/webp;base64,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" alt="عضو باشگاه"><div><small data-en="A MEMBER STORY" data-fa="از اعضای باشگاه">از اعضای باشگاه</small><strong data-en="REAL PEOPLE. REAL TRAINING." data-fa="تمرین واقعی، آدم‌های واقعی.">تمرین واقعی، آدم‌های واقعی.</strong><a href="#coaches" data-page-link="coaches" data-en="MEET THE TEAM ↗" data-fa="آشنایی با تیم ↗">آشنایی با تیم ↗</a></div></div>
+ <div class="home-samples"><span data-en="SELECTED WORK & TRAINING VIDEOS" data-fa="نمونه‌کارها و ویدئوهای آموزشی">نمونه‌کارها و ویدئوهای آموزشی</span><div class="home-sample-links"><a href="https://www.instagram.com/reel/DeG0QWNOLZb/" target="_blank" rel="noopener">01</a><a href="https://www.instagram.com/reel/DanabtYsrwc/" target="_blank" rel="noopener">02</a><a href="https://www.instagram.com/reel/DbtYCRUv7x7/" target="_blank" rel="noopener">03</a><a href="https://www.instagram.com/reel/DcRQ4EdPrps/" target="_blank" rel="noopener">04</a></div></div>
+ <div class="home-quick"><a href="#shop" data-page-link="shop"><b>✣</b><span data-en="TRAINING PLANS" data-fa="پلن‌های تمرینی">پلن‌های تمرینی</span></a><a href="#booking" data-page-link="booking"><b>▦</b><span data-en="ONLINE BOOKING" data-fa="رزرو آنلاین کلاس‌ها">رزرو آنلاین کلاس‌ها</span></a><a href="#about" data-page-link="about"><b>♜</b><span data-en="EXPERIENCE & EXPERTISE" data-fa="تجربه و تخصص">تجربه و تخصص</span></a><a href="#venues" data-page-link="venues"><b>⌖</b><span data-en="TRAINING VENUE" data-fa="باشگاه مجهز">باشگاه مجهز</span></a></div>
+</section>
 <section class="wrap hero">
  <div>
   <div class="eyebrow" data-en="SPORTS CLASSES · SPECIALIST COACHES · PARTNER VENUES" data-fa="کلاس‌های ورزشی، مربی‌های حرفه‌ای و باشگاه‌های همکار">SPORTS CLASSES · SPECIALIST COACHES · PARTNER VENUES</div>
@@ -148,19 +227,6 @@ body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
  <div class="heroart" aria-label="فضای ورزشی با دو ورزشکار"><div class="artline"></div><div class="artline two"></div><div class="athlete athlete-man" aria-hidden="true"></div><div class="athlete athlete-woman" aria-hidden="true"></div><div class="dumbbell" aria-hidden="true"></div><div class="artlabel">SPORT / PERFORMANCE / ENERGY — 01</div></div>
 </section>
 
-<section class="scroll-experience" id="experience" aria-label="MAZAHERI INC. training experience">
- <div class="experience-stage" id="experienceStage">
-  <div class="experience-glow"></div>
-  <div class="experience-top"><span>MAZAHERI INC.</span><span class="experience-count">01 — 03</span></div>
-  <div class="experience-athlete exp-man" aria-hidden="true"></div>
-  <div class="experience-athlete exp-woman" aria-hidden="true"></div>
-  <div class="experience-equipment" aria-hidden="true"><div class="equipment-bar"></div><div class="equipment-weight"></div></div>
-  <div class="experience-copy exp-copy-one"><span class="eyebrow" data-en="01 / IGNITE" data-fa="۰۱ / شروع پرقدرت">۰۱ / شروع پرقدرت</span><h2 data-en="FIND YOUR<br>POWER." data-fa="قدرتت رو<br>بیدار کن.">قدرتت رو<br>بیدار کن.</h2><p data-en="Every rep starts with a decision." data-fa="هر تکرار، شروع یک قدم قوی‌تره.">هر تکرار، شروع یک قدم قوی‌تره.</p></div>
-  <div class="experience-copy exp-copy-two"><span class="eyebrow" data-en="02 / BUILD" data-fa="۰۲ / ساختن">۰۲ / ساختن</span><h2 data-en="MOVE WITH<br>PURPOSE." data-fa="هدفمند<br>حرکت کن.">هدفمند<br>حرکت کن.</h2><p data-en="Strength, skill and consistency — built together." data-fa="قدرت، مهارت و استمرار؛ قدم‌به‌قدم ساخته می‌شن.">قدرت، مهارت و استمرار؛ قدم‌به‌قدم ساخته می‌شن.</p></div>
-  <div class="experience-copy exp-copy-three"><span class="eyebrow" data-en="03 / PERFORM" data-fa="۰۳ / عملکرد">۰۳ / عملکرد</span><h2 data-en="BECOME<br>STRONGER." data-fa="نسخه قوی‌تر<br>خودت باش.">نسخه قوی‌تر<br>خودت باش.</h2><p data-en="Train smart. Perform beyond." data-fa="هوشمندانه تمرین کن؛ فراتر از قبل عمل کن.">هوشمندانه تمرین کن؛ فراتر از قبل عمل کن.</p><a class="btn primary" href="#classes" data-en="Explore classes ↗" data-fa="دیدن کلاس‌ها ↗">دیدن کلاس‌ها ↗</a></div>
-  <div class="experience-progress"><i></i></div>
- </div>
-</section>
 \n<div class="wrap stats">
  <div class="stat"><b>01</b><span data-en="Performance" data-fa="عملکرد ورزشی">Performance</span></div>
  <div class="stat"><b>02</b><span data-en="Sports media" data-fa="رسانه ورزشی">Sports media</span></div>
@@ -254,6 +320,33 @@ const langBtn=document.getElementById('lang');
 function setLang(lang){document.body.classList.toggle('fa',lang==='fa');document.documentElement.lang=lang;document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=el.dataset[lang]});langBtn.textContent=lang==='en'?'FA / فارسی':'EN / English';document.body.dir=lang==='fa'?'rtl':'ltr';}
 langBtn.addEventListener('click',()=>setLang(document.documentElement.lang==='en'?'fa':'en'));
 setLang('fa');
+
+const siteMain=document.getElementById('siteMain');
+const pageSections=['classes','coaches','venues','services','about','work','shop','register','contact'];
+const pageTitles={booking:'رزرو آنلاین',classes:'تعرفه‌ها',coaches:'مربی‌ها',venues:'باشگاه',services:'خدمات',about:'درباره ما',work:'نمونه‌کارها',shop:'پلن‌های تمرینی',register:'ثبت‌نام',contact:'تماس'};
+function showPage(page){
+ const valid=['home','booking','classes','coaches','venues','services','about','work','shop','register','contact'];
+ if(!valid.includes(page)) page='home';
+ document.body.dataset.page=page==='home'?'home':'inner';
+ siteMain.dataset.page=page;
+ document.querySelectorAll('#siteMain>section').forEach(s=>s.classList.remove('is-page'));
+ const show=page==='home'?[]:page==='booking'?['classes','register']:[page];
+ show.forEach(id=>document.getElementById(id)?.classList.add('is-page'));
+ document.querySelectorAll('[data-page-link]').forEach(a=>a.classList.toggle('active',a.dataset.pageLink===page));
+ const title=document.getElementById('innerPageTitle');
+ if(title) title.textContent=pageTitles[page]||'MAZAHERI INC.';
+ if(page==='home') history.replaceState(null,'',location.pathname);
+ else history.replaceState(null,'','#'+page);
+ document.getElementById('mainNav')?.classList.remove('open');
+ const mt=document.getElementById('menuToggle');if(mt){mt.setAttribute('aria-expanded','false');mt.textContent='MENU'}
+ window.scrollTo({top:0,behavior:'instant'});
+}
+document.querySelectorAll('[data-page-link]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();showPage(a.dataset.pageLink)}));
+document.querySelectorAll('#mainNav a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const p=a.getAttribute('href').slice(1);showPage(p)}));
+const navBrand=document.querySelector('#innerNav .brand');navBrand?.addEventListener('click',e=>{e.preventDefault();showPage('home')});
+const back=document.createElement('span');back.id='innerPageTitle';back.className='inner-page-title';back.textContent='MAZAHERI INC.';document.querySelector('#innerNav .navright')?.prepend(back);
+const requested=location.hash.slice(1);showPage(requested||'home');
+
 const menuToggle=document.getElementById('menuToggle');
 const mainNav=document.getElementById('mainNav');
 menuToggle.addEventListener('click',()=>{const open=mainNav.classList.toggle('open');menuToggle.setAttribute('aria-expanded',String(open));menuToggle.textContent=open?'CLOSE':'MENU';});
