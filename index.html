@@ -317,6 +317,60 @@ main[data-page="home"]{height:auto;min-height:100svh;overflow:visible}
  .photo-lightbox img{max-width:96vw;max-height:84svh}
 }
 
+
+/* Restore the full-screen gym hero, then place coach and reel below it in scroll order */
+main[data-page="home"]{height:auto!important;min-height:100svh!important;overflow:visible!important}
+#home-artboard{display:flex!important;flex-direction:column;align-items:center;position:relative;width:100%;height:auto!important;min-height:100svh!important;max-width:1600px;margin:0 auto;overflow:visible!important;padding:0 0 28px}
+#home-artboard>.home-photo{position:absolute;inset:0 0 auto;width:100%;height:100svh!important;object-fit:cover;object-position:center 45%;filter:brightness(.38) saturate(.9);transform:none}
+#home-artboard>.home-shade{position:absolute;inset:0 0 auto;width:100%;height:100svh!important;background:linear-gradient(180deg,#05080675 0%,#080b0870 48%,#050806e8 100%),linear-gradient(90deg,#05080688,transparent 70%)}
+.home-title{position:absolute;left:50%;top:19%;width:min(720px,90%);transform:translateX(-50%);text-align:center;z-index:2}
+.home-title h1{font-size:clamp(48px,7vw,88px);margin:18px 0;color:#fff;text-shadow:0 6px 28px #000}
+.home-title p{font-size:clamp(12px,1.4vw,16px);color:#fff;text-shadow:0 2px 12px #000}
+.home-title .btn{margin-top:18px;min-width:160px;box-shadow:0 8px 30px #0008}
+.home-member{position:relative;left:auto;top:auto;bottom:auto;transform:none;width:min(640px,90%);height:160px;margin:calc(100svh + 22px) auto 0;flex-shrink:0}
+.home-member:hover{transform:translateY(-4px)}
+.home-samples{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:min(760px,92%);height:auto;min-height:0;margin:24px auto 28px;padding:16px 18px;flex-shrink:0}
+.home-video-panel{display:flex;flex-direction:column;gap:12px}
+.home-muscleup{display:block;flex:initial;width:100%;height:auto;min-height:760px;overflow:visible!important}
+.home-muscleup iframe{display:block;width:100%!important;height:760px!important;min-height:760px!important;max-height:none!important;border:0!important}
+.home-muscleup .reel-fallback{height:auto;min-height:700px;padding:28px}
+.home-video-panel .instagram-media{width:100%!important;max-width:100%!important;min-width:0!important;max-height:none!important}
+.home-quick{position:relative;left:auto;right:auto;bottom:auto;width:92%;height:76px;margin:0 auto;flex-shrink:0}
+@media(max-width:800px){
+ #home-artboard{min-height:100svh!important;padding-bottom:22px}
+ #home-artboard>.home-photo,#home-artboard>.home-shade{height:100svh!important}
+ .home-title{top:18%;width:92%}
+ .home-title h1{font-size:clamp(42px,10vw,62px)}
+ .home-title p{font-size:12px}
+ .home-title .btn{margin-top:14px}
+ .home-member{left:auto;top:auto;bottom:auto;width:90%;height:138px;margin:calc(100svh + 18px) auto 0;transform:none}
+ .home-member:hover{transform:translateY(-3px)}
+ .home-member img{width:31%}
+ .home-member>div{padding:10px 13px;gap:7px}
+ .home-samples{right:auto;left:auto;bottom:auto;width:94%;height:auto;min-height:0;margin:20px auto 24px;padding:12px}
+ .home-muscleup{min-height:740px}
+ .home-muscleup iframe{height:760px!important;min-height:760px!important}
+ .home-muscleup .reel-fallback{min-height:700px}
+ .home-quick{height:auto;min-height:76px;width:94%;margin:0 auto}
+}
+@media(max-width:520px){
+ .home-title{top:17%;width:94%}
+ .home-title h1{font-size:42px}
+ .home-title p{font-size:11px}
+ .home-member{left:auto;top:auto;bottom:auto;width:92%;height:126px;margin:calc(100svh + 14px) auto 0;transform:none}
+ .home-member:hover{transform:translateY(-3px)}
+ .home-member img{width:32%}
+ .home-member>div{padding:8px 10px;gap:5px}
+ .home-member strong{font-size:13px}
+ .home-member span{font-size:9px}
+ .home-samples{width:94%;margin:18px auto 22px;padding:10px}
+ .home-muscleup{min-height:720px}
+ .home-muscleup iframe{height:740px!important;min-height:740px!important}
+ .home-muscleup .reel-fallback{min-height:680px}
+ .home-quick{grid-template-columns:repeat(2,1fr);row-gap:0}
+ .home-quick a{min-height:54px;font-size:9px}
+}
+
 </style>
 </head>
 <body class="fa">
