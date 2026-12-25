@@ -246,6 +246,77 @@ body[data-page="inner"] .back-home{display:inline-flex;align-items:center;gap:7p
 .home-sample-links small{position:absolute;bottom:9px;left:10px;z-index:2;font:800 9px Manrope;letter-spacing:.13em;color:#c5ff00;text-shadow:0 2px 6px #000}
 @media(max-width:800px){.back-home{padding:7px 10px;font-size:10px}}
 @media(max-width:520px){.back-home{padding:6px 9px;font-size:9px}}
+
+/* Home refresh: centered coach card followed by a full-size reel section */
+main[data-page="home"]{height:auto;min-height:100svh;overflow:visible}
+#home-artboard{height:auto;min-height:100svh;overflow:visible;padding:0 0 28px}
+#home-artboard>.home-photo,#home-artboard>.home-shade{position:absolute;top:0;left:0;right:0;height:100svh;bottom:auto}
+.home-title{top:12%;width:min(680px,88%)}
+.home-member{left:50%;top:61%;bottom:auto;width:min(640px,78%);height:160px;transform:translateX(-50%);z-index:4}
+.home-member:hover{transform:translateX(-50%) translateY(-4px)}
+.home-member img{width:30%;object-position:center 25%}
+.home-member>div{padding:18px 24px;gap:10px}
+.home-member strong{font-size:clamp(16px,2vw,24px)}
+.home-member span{font-size:12px}
+.home-samples{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:min(760px,92%);height:auto;min-height:0;margin:calc(100svh + 18px) auto 38px;padding:16px 18px;z-index:3}
+.home-video-panel{display:flex;flex-direction:column;gap:12px}
+.home-video-heading{min-height:30px}
+.home-video-heading>span{font-size:12px}
+.home-video-heading>a{font-size:11px}
+.home-muscleup{display:block;flex:initial;width:100%;height:auto;min-height:760px;overflow:visible!important}
+.home-muscleup iframe{display:block;width:100%!important;height:760px!important;min-height:760px!important;max-height:none!important;border:0!important}
+.home-muscleup .reel-fallback{height:auto;min-height:700px;padding:28px}
+.home-video-panel .instagram-media{width:100%!important;max-width:100%!important;min-width:0!important;max-height:none!important}
+.home-quick{position:relative;left:auto;right:auto;bottom:auto;width:92%;height:76px;margin:0 auto;z-index:4}
+.home-quick a{font-size:11px}
+.coach-photo,.coach-gallery img{cursor:zoom-in;transition:filter .2s,transform .2s}
+.coach-photo:hover,.coach-gallery img:hover{filter:brightness(1.12);transform:scale(1.015)}
+.photo-lightbox{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:24px;background:#020402ed;backdrop-filter:blur(8px)}
+.photo-lightbox.is-open{display:flex}
+.photo-lightbox img{display:block;max-width:min(92vw,1100px);max-height:88svh;width:auto;height:auto;object-fit:contain;border:1px solid #b7ff0066;border-radius:10px;box-shadow:0 20px 80px #000}
+.photo-lightbox-close{position:absolute;top:18px;right:18px;width:44px;height:44px;border:1px solid #b7ff00;background:#101610;color:#c5ff00;border-radius:50%;font-size:25px;line-height:1}
+.photo-lightbox-caption{position:absolute;bottom:18px;left:20px;right:20px;text-align:center;color:#e8eee5;font-size:12px}
+@media(max-width:800px){
+ main[data-page="home"]{height:auto;min-height:100svh;overflow:visible}
+ .home-title{top:12%;width:90%}
+ .home-member{left:50%;top:58%;bottom:auto;width:90%;height:138px;transform:translateX(-50%)}
+ .home-member:hover{transform:translateX(-50%) translateY(-3px)}
+ .home-member img{width:31%}
+ .home-member>div{padding:10px 13px;gap:7px}
+ .home-member strong{font-size:clamp(14px,4vw,19px)}
+ .home-member span{font-size:10px}
+ .home-samples{right:auto;left:auto;bottom:auto;width:94%;height:auto;min-height:0;margin:calc(100svh + 12px) auto 28px;padding:12px}
+ .home-video-panel{gap:9px}
+ .home-video-heading>span{font-size:11px}
+ .home-video-heading>a{font-size:10px}
+ .home-muscleup{min-height:740px}
+ .home-muscleup iframe{height:760px!important;min-height:760px!important}
+ .home-muscleup .reel-fallback{min-height:700px}
+ .home-quick{height:auto;min-height:76px;width:94%;margin:0 auto}
+ .home-quick a{font-size:9px}
+}
+@media(max-width:520px){
+ main[data-page="home"]{min-height:100svh}
+ .home-title{top:12%;width:94%}
+ .home-title h1{font-size:42px}
+ .home-member{top:57%;width:92%;height:126px;left:50%;bottom:auto}
+ .home-member img{width:32%}
+ .home-member>div{padding:8px 10px;gap:5px}
+ .home-member strong{font-size:13px}
+ .home-member span{font-size:9px}
+ .home-member small{font-size:8px}
+ .home-samples{width:94%;margin:calc(100svh + 8px) auto 24px;padding:10px}
+ .home-video-heading>span{font-size:10px}
+ .home-video-heading>a{font-size:9px}
+ .home-muscleup{min-height:720px}
+ .home-muscleup iframe{height:740px!important;min-height:740px!important}
+ .home-muscleup .reel-fallback{min-height:680px}
+ .home-quick{grid-template-columns:repeat(2,1fr);row-gap:0}
+ .home-quick a{min-height:54px;font-size:9px}
+ .photo-lightbox{padding:14px}
+ .photo-lightbox img{max-width:96vw;max-height:84svh}
+}
+
 </style>
 </head>
 <body class="fa">
@@ -360,6 +431,33 @@ body[data-page="inner"] .back-home{display:inline-flex;align-items:center;gap:7p
 </main>
 <footer class="wrap footer"><span>© 2026 MAZAHERI INC.</span><span>SPORTS · PERFORMANCE · CREATIVE</span><span data-en="DESIGNED TO MOVE FORWARD" data-fa="برای قدم بعدی، با قدرت">DESIGNED TO MOVE FORWARD</span><a href="privacy.html" data-en="PRIVACY" data-fa="حریم خصوصی">PRIVACY</a></footer>
 <script>
+
+/* Coach photo lightbox: tap any profile or gallery photo to enlarge */
+(function(){
+ const box=document.createElement('div');
+ box.className='photo-lightbox';
+ box.setAttribute('role','dialog');
+ box.setAttribute('aria-modal','true');
+ box.setAttribute('aria-label','نمایش بزرگ عکس');
+ box.innerHTML='<button class="photo-lightbox-close" type="button" aria-label="بستن">×</button><img alt=""><div class="photo-lightbox-caption"></div>';
+ document.body.appendChild(box);
+ const large=box.querySelector('img');
+ const caption=box.querySelector('.photo-lightbox-caption');
+ const close=()=>{box.classList.remove('is-open');large.removeAttribute('src');document.body.style.overflow='';};
+ document.querySelectorAll('#coaches .coach-photo,#coaches .coach-gallery img').forEach(photo=>{
+  photo.addEventListener('click',()=>{
+   large.src=photo.currentSrc||photo.src;
+   large.alt=photo.alt||'Coach photo';
+   caption.textContent=photo.alt||'';
+   box.classList.add('is-open');
+   document.body.style.overflow='hidden';
+  });
+ });
+ box.querySelector('.photo-lightbox-close').addEventListener('click',close);
+ box.addEventListener('click',e=>{if(e.target===box)close();});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&box.classList.contains('is-open'))close();});
+})();
+
 const langBtn=document.getElementById('lang');
 function setLang(lang){document.body.classList.toggle('fa',lang==='fa');document.documentElement.lang=lang;document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=el.dataset[lang]});langBtn.textContent=lang==='en'?'FA / فارسی':'EN / English';document.body.dir=lang==='fa'?'rtl':'ltr';}
 langBtn.addEventListener('click',()=>setLang(document.documentElement.lang==='en'?'fa':'en'));
