@@ -154,7 +154,7 @@ body.fa .home-title h1{font-family:'Lalezar','Estedad',sans-serif;letter-spacing
 .home-samples{position:absolute;right:5.5%;bottom:13%;width:47%;height:29%;padding:16px 18px;border:1px solid #ffffff3b;border-radius:12px;background:linear-gradient(130deg,#080b09ed,#17130ff0);box-shadow:0 18px 55px #0009;z-index:3}
 .home-samples>span{display:block;color:#ff7b18;margin-bottom:12px}
 .home-sample-links{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;height:calc(100% - 27px)}
-.home-sample-links a{display:grid;place-items:center;border:1px solid #ffffff55;border-radius:8px;background:linear-gradient(145deg,#28312a,#111);font:800 22px Manrope;color:#fff;position:relative}
+.home-sample-links a{display:grid;place-items:center;border:1px solid #ffffff55;border-radius:8px;background:linear-gradient(145deg,#28312a,#111);font:800 22px Manrope;color:#fff;position:relative}.home-sample-links .igmark{font-size:clamp(34px,4vw,54px);line-height:1;color:#fff;text-shadow:0 2px 12px #000}.home-sample-links .igplay{font-size:22px;position:absolute;z-index:3;top:50%;left:50%;transform:translate(-50%,-50%);color:#c5ff00;text-shadow:0 2px 8px #000}.home-sample-links a small{font-size:11px;bottom:7px;left:8px}
 .home-sample-links a:after{content:"▶";font-size:15px;position:absolute;inset:0;display:grid;place-items:center;border-radius:8px;background:#0005}
 .home-quick{position:absolute;bottom:1.8%;left:4%;right:4%;height:8%;display:grid;grid-template-columns:repeat(4,1fr);z-index:4;border-top:1px solid #ffffff38}
 .home-quick a{display:flex;align-items:center;justify-content:center;gap:12px;color:#fff;font-size:12px;border-right:1px solid #ffffff30}
@@ -223,7 +223,7 @@ body[data-page="inner"] #innerNav .links a.active{color:var(--lime)}
 }
 
 /* Navigation back affordance and more legible Instagram reel tiles */
-.back-home{display:none;border:1px solid #b7ff00;background:#0a0e0a;color:#c5ff00;border-radius:22px;padding:8px 14px;font:700 11px inherit;cursor:pointer;white-space:nowrap}
+.back-home{display:none;border:1px solid #b7ff00;background:#0a0e0a;color:#c5ff00;border-radius:22px;padding:9px 15px;font:700 12px Estedad, sans-serif;cursor:pointer;white-space:nowrap;transition:background .2s,border-color .2s}.back-home:hover{background:#b7ff001c;border-color:#ff6a00}
 body[data-page="inner"] .back-home{display:inline-flex;align-items:center;gap:7px}
 .home-sample-links a{overflow:hidden;background:linear-gradient(145deg,#28312a,#111);text-decoration:none}
 .home-sample-links a:after{content:"";background:linear-gradient(0deg,#0009,transparent 70%);pointer-events:none}
@@ -285,7 +285,6 @@ body[data-page="inner"] .back-home{display:inline-flex;align-items:center;gap:7p
  <div class="sectionhead"><div><div class="eyebrow">02 / OUR PEOPLE</div><h2 data-en="MEET THE COACHES" data-fa="مربی‌های ما">MEET THE COACHES</h2></div><p data-en="Meet the specialist coaches leading our classes and supporting athletic development." data-fa="با مربی‌هایی آشنا شو که قراره توی مسیر تمرین همراهت باشن.">Meet the specialist coaches leading our classes and supporting athletic development.</p></div>
  <div class="directory">
   <article class="directory-card coach-card"><img class="coach-photo" src="photo_2026-12-11_15-16-14.jpg" alt="Alireza Kazemi — coach profile" loading="lazy"><div><h3 data-en="Alireza Kazemi" data-fa="علیرضا کاظمی">Alireza Kazemi</h3><p data-en="BSc in Physical Education · MSc in Pathology" data-fa="کارشناسی تربیت بدنی · کارشناسی ارشد آسیب‌شناسی">BSc in Physical Education · MSc in Pathology</p><p data-en="Specialty: CrossFit" data-fa="حوزه تخصصی: کراسفیت">Specialty: CrossFit</p><p data-en="Coaching location: Peak Center, Karaj" data-fa="محل برگزاری کلاس‌ها: پیک سنتر، کرج">Coaching location: Peak Center, Karaj</p></div><div class="coach-gallery"><img src="photo_2026-12-11_15-16-16.jpg" alt="Alireza training — resistance band setup" loading="lazy"><img src="photo_2026-12-11_15-16-17.jpg" alt="Alireza athletic training profile" loading="lazy"><img src="photo_2026-12-11_15-16-18.jpg" alt="Alireza mirror training portrait" loading="lazy"><img src="photo_2026-12-11_15-16-19.jpg" alt="Alireza dumbbell training" loading="lazy"></div><a class="btn" href="https://www.instagram.com/alirezakazemiam/" target="_blank" rel="noopener" data-en="Instagram profile ↗" data-fa="اینستاگرام علیرضا ↗">Instagram profile ↗</a></article>
-  <article class="directory-card"><div class="placeholder" data-en="COACH PROFILE — COMING SOON" data-fa="پروفایل مربی — به‌زودی">COACH PROFILE — COMING SOON</div><div><h3 data-en="More coaches" data-fa="مربیان دیگر">More coaches</h3><p data-en="Additional coach profiles will be added when their verified details are available." data-fa="پروفایل مربیان دیگر پس از دریافت اطلاعات تأییدشده اضافه خواهد شد.">Additional coach profiles will be added when their verified details are available.</p></div></article>
  </div>
 </section>
 <section class="wrap section" id="venues">
@@ -378,8 +377,22 @@ const navBrand=document.querySelector('#innerNav .brand');navBrand?.addEventList
 const back=document.createElement('span');back.id='innerPageTitle';back.className='inner-page-title';back.textContent='MAZAHERI INC.';document.querySelector('#innerNav .navright')?.prepend(back);
 const requested=location.hash.slice(1);showPage(requested||'home',false);
 history.replaceState({page:requested||'home'},'',requested?'#'+requested:location.pathname);
-document.getElementById('backHome')?.addEventListener('click',()=>{if(pageStack.length>1){history.back()}else{showPage('home')}});
-window.addEventListener('popstate',()=>{const p=location.hash.slice(1)||'home';if(pageStack.length>1)pageStack.pop();showPage(p,false);});
+document.getElementById('backHome')?.addEventListener('click',()=>{
+ if(pageStack.length>1){
+  pageStack.pop();
+  const previous=pageStack[pageStack.length-1]||'home';
+  history.replaceState({page:previous},'',previous==='home'?location.pathname:'#'+previous);
+  showPage(previous,false);
+ }else if(document.body.dataset.page==='inner'){
+  history.replaceState({page:'home'},'',location.pathname);
+  showPage('home',false);
+ }
+});
+window.addEventListener('popstate',event=>{
+ const p=(event.state&&event.state.page)||location.hash.slice(1)||'home';
+ if(pageStack[pageStack.length-1]!==p){const at=pageStack.lastIndexOf(p);pageStack=at>=0?pageStack.slice(0,at+1):[p];}
+ showPage(p,false);
+});
 
 const menuToggle=document.getElementById('menuToggle');
 const mainNav=document.getElementById('mainNav');
