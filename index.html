@@ -371,12 +371,24 @@ main[data-page="home"]{height:auto!important;min-height:100svh!important;overflo
  .home-quick a{min-height:54px;font-size:9px}
 }
 
+
+/* DERMA WAY sister-brand entry */
+.derma-nav-link{color:#e8d9c4!important;border:1px solid #75634c;padding:9px 12px;letter-spacing:.08em}
+.derma-nav-link:hover{background:#e8d9c4;color:#15130f!important}
+.derma-way-entry{margin:18px auto 70px;padding:34px;border:1px solid #6b5b46;background:linear-gradient(115deg,#171711,#292318 58%,#171711);display:grid;grid-template-columns:1.15fr .85fr;gap:25px;align-items:center;overflow:hidden;position:relative}
+.derma-way-entry .entry-kicker{font-size:10px;letter-spacing:.22em;color:#d9c5a6}
+.derma-way-entry h2{font:800 clamp(30px,5vw,58px)/1 Manrope,sans-serif;letter-spacing:.04em;margin:15px 0;color:#f5eee4}
+.derma-way-entry p{font-size:13px;line-height:2;color:#c6bba9;max-width:530px}
+.derma-way-entry .entry-visual{min-height:180px;background:linear-gradient(145deg,#e9e0d3,#c9b9a2 60%,#a38d72);display:grid;place-items:center;color:#43392d;font:800 clamp(28px,5vw,58px) Manrope;letter-spacing:.12em;position:relative}
+.derma-way-entry .entry-visual:after{content:"";position:absolute;inset:14px;border:1px solid #ffffff99}
+.derma-way-entry .btn{border-color:#e8d9c4;color:#f5eee4}
+@media(max-width:760px){.derma-nav-link{padding:7px 8px;font-size:9px}.derma-way-entry{grid-template-columns:1fr;padding:23px;margin-bottom:45px}.derma-way-entry .entry-visual{min-height:130px;order:-1}}
 </style>
 </head>
 <body class="fa">
 <header class="wrap nav" id="innerNav">
   <a class="brand" href="#home" data-page-link="home">MAZAHERI INC.<small>SPORTS · PERFORMANCE · CREATIVE</small></a>
-  <nav class="links" id="mainNav" aria-label="Main navigation"><a href="#home" data-page-link="home" data-en="Home" data-fa="خانه">Home</a><a href="#booking" data-page-link="booking" data-en="Online booking" data-fa="رزرو آنلاین">Online booking</a><a href="#coaches" data-page-link="coaches" data-en="Coaches" data-fa="مربی‌ها">Coaches</a><a href="#services" data-page-link="services" data-en="Services" data-fa="خدمات">Services</a><a href="#venues" data-page-link="venues" data-en="Gym" data-fa="باشگاه">Gym</a><a href="#about" data-page-link="about" data-en="About" data-fa="درباره ما">About</a><a href="#contact" data-page-link="contact" data-en="Contact" data-fa="تماس">Contact</a></nav>
+  <nav class="links" id="mainNav" aria-label="Main navigation"><a href="#home" data-page-link="home" data-en="Home" data-fa="خانه">Home</a><a href="#booking" data-page-link="booking" data-en="Online booking" data-fa="رزرو آنلاین">Online booking</a><a href="#coaches" data-page-link="coaches" data-en="Coaches" data-fa="مربی‌ها">Coaches</a><a href="#services" data-page-link="services" data-en="Services" data-fa="خدمات">Services</a><a href="#venues" data-page-link="venues" data-en="Gym" data-fa="باشگاه">Gym</a><a href="#about" data-page-link="about" data-en="About" data-fa="درباره ما">About</a><a href="#contact" data-page-link="contact" data-en="Contact" data-fa="تماس">Contact</a><a href="./derma-way/" data-en="DERMA WAY" data-fa="DERMA WAY" class="derma-nav-link">DERMA WAY ↗</a></nav>
   <div class="navright"><button class="back-home" id="backHome" type="button" aria-label="بازگشت به صفحه قبل">← بازگشت</button><button class="menu" id="menuToggle" aria-expanded="false" aria-controls="mainNav">MENU</button><button class="lang" id="lang" type="button">EN / English</button></div>
 </header>
 <main id="siteMain" data-page="home"><section id="home-artboard" class="home-artboard" aria-label="MAZAHERI INC. home">
@@ -482,6 +494,16 @@ main[data-page="home"]{height:auto!important;min-height:100svh!important;overflo
  </form>
 </section>
 <section class="wrap section" id="contact"><div class="contact"><div><div class="eyebrow">05 / LET'S WORK TOGETHER</div><h2 data-en="MAKE YOUR NEXT<br>MOVE COUNT." data-fa="حرکت بعدی‌ات را<br>هدفمند انجام بده.">MAKE YOUR NEXT<br>MOVE COUNT.</h2><p data-en="For class enquiries, registration requests, coaching and partnerships." data-fa="برای پرس‌وجو درباره کلاس‌ها، ثبت‌نام در کلاس، همکاری با مربیان و مجموعه‌های ورزشی.">For coaching, production, collaborations and digital projects.</p></div><a class="btn primary" href="https://wa.me/989357370926" target="_blank" rel="noopener" data-en="Start a conversation ↗" data-fa="با ما در تماس باش ↗">Start a conversation ↗</a></div></section>
+
+<section class="wrap derma-way-entry" id="derma-way-entry" aria-label="DERMA WAY online store">
+ <div>
+  <span class="entry-kicker">A NEW WORLD OF BEAUTY & CARE</span>
+  <h2>DERMA WAY</h2>
+  <p data-en="Discover a new destination for skincare, beauty and personal care. Your skin. Your way." data-fa="یک مقصد تازه برای مراقبت پوست، زیبایی و محصولات بهداشتی؛ با انتخاب‌هایی برای سبک زندگی تو.">یک مقصد تازه برای مراقبت پوست، زیبایی و محصولات بهداشتی؛ با انتخاب‌هایی برای سبک زندگی تو.</p>
+  <a class="btn" href="./derma-way/" data-en="ENTER DERMA WAY ↗" data-fa="ورود به فروشگاه DERMA WAY ↗">ورود به فروشگاه DERMA WAY ↗</a>
+ </div>
+ <a class="entry-visual" href="./derma-way/" aria-label="ورود به DERMA WAY">DERMA WAY</a>
+</section>
 </main>
 <footer class="wrap footer"><span>© 2026 MAZAHERI INC.</span><span>SPORTS · PERFORMANCE · CREATIVE</span><span data-en="DESIGNED TO MOVE FORWARD" data-fa="برای قدم بعدی، با قدرت">DESIGNED TO MOVE FORWARD</span><a href="privacy.html" data-en="PRIVACY" data-fa="حریم خصوصی">PRIVACY</a></footer>
 <script>
