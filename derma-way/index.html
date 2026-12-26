@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f0ea">
+<title>DERMA WAY — مسیر زیبایی و مراقبت</title>
+<meta name="description" content="DERMA WAY؛ مقصدی برای مراقبت پوست، زیبایی و محصولات بهداشتی. Your Skin. Your Way.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f3f0ea;--paper:#fffefa;--sand:#d8cfc0;--taupe:#9a8c7b;--ink:#343631;--muted:#77766f;--line:#e4ded4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'Vazirmatn',sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}.shell{width:min(1240px,calc(100% - 48px));margin:auto}
+.topline{background:#e8e1d6;text-align:center;padding:8px 15px;font-size:10px;letter-spacing:.12em;color:#6b6258}
+header{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:20px}
+.logo{font:700 25px 'DM Sans',sans-serif;letter-spacing:.18em;white-space:nowrap}.logo span{display:block;font:10px 'DM Sans',sans-serif;letter-spacing:.28em;color:var(--taupe);margin-top:5px}
+nav{display:flex;gap:27px;font-size:12px;color:#625f58}nav a:hover{color:#a18a6b}
+.tools{display:flex;align-items:center;gap:15px}.tool{border:0;background:none;color:var(--ink);font-size:18px;cursor:pointer}
+.hero{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:center;padding:34px 0 62px}
+.hero-copy{padding:35px 3vw 35px 0}.eyebrow{font:600 10px 'DM Sans',sans-serif;letter-spacing:.2em;color:#9b8467;text-transform:uppercase}
+.hero h1{font-size:clamp(38px,5.5vw,68px);line-height:1.25;font-weight:600;margin:22px 0 15px;letter-spacing:-.04em}
+.hero p{font-size:14px;line-height:2.1;color:var(--muted);max-width:440px;margin:0}
+.actions{display:flex;gap:12px;align-items:center;margin-top:27px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;background:var(--ink);color:#fff;font-size:11px;letter-spacing:.04em;border:1px solid var(--ink);transition:.2s}
+.btn:hover{background:#6d6255;border-color:#6d6255;transform:translateY(-2px)}
+.btn.light{background:transparent;color:var(--ink);border-color:#b9ad9d}
+.hero-image{min-height:480px;background:#e2d9cc url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1400&q=85') center/cover no-repeat;position:relative}
+.hero-image:after{content:"";position:absolute;inset:18px;border:1px solid #ffffffaa}
+.hero-stamp{position:absolute;bottom:28px;right:28px;background:#f3f0eaee;padding:17px 20px;font:600 11px 'DM Sans',sans-serif;letter-spacing:.15em}
+.section{padding:58px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:26px}
+.section-head h2{font-size:28px;font-weight:600;margin:8px 0 0}.section-head p{font-size:12px;color:var(--muted);max-width:360px;line-height:1.9;margin:0}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.category{background:var(--paper);padding:12px 12px 18px;text-align:center;transition:.2s}.category:hover{transform:translateY(-4px)}
+.category img{width:100%;height:210px;object-fit:cover;display:block;background:var(--sand)}.category strong{display:block;margin-top:14px;font-size:13px;font-weight:600}.category span{font-size:10px;color:var(--muted)}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.product{background:var(--paper);padding:12px;position:relative}.product img{width:100%;height:245px;object-fit:cover;background:#e8e2d9;display:block}.product .tag{position:absolute;top:22px;right:22px;background:#f3f0ea;padding:5px 9px;font-size:9px}
+.product h3{font-size:13px;font-weight:600;margin:14px 0 5px}.product p{font-size:10px;color:var(--muted);margin:0}.product-foot{display:flex;justify-content:space-between;align-items:center;margin-top:15px;font-size:12px}.product-foot a{border-bottom:1px solid var(--taupe);padding-bottom:3px;font-size:10px}
+.brand-strip{background:#e6dfd4;padding:44px 25px;text-align:center;margin:25px 0}.brand-strip h2{font:600 clamp(24px,4vw,40px) 'DM Sans',sans-serif;letter-spacing:.12em;margin:12px 0}.brand-strip p{font-size:12px;color:#777166}
+.editorial{display:grid;grid-template-columns:1fr 1fr;gap:18px}.editorial-card{min-height:260px;padding:30px;background:#d9cfc0;display:flex;flex-direction:column;justify-content:end;align-items:flex-start}.editorial-card:nth-child(2){background:#e8e1d6}.editorial-card h3{font-size:22px;font-weight:600;margin:10px 0}.editorial-card p{font-size:12px;line-height:1.9;color:#6e675e;max-width:360px}.editorial-card a{font-size:11px;border-bottom:1px solid;padding-bottom:4px}
+footer{margin-top:65px;background:#343631;color:#f3f0ea;padding:45px 0 25px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}.footer-logo{font:700 22px 'DM Sans';letter-spacing:.16em}.footer p,.footer a{font-size:11px;color:#c9c4bb;line-height:2}.footer h4{font-size:12px;font-weight:600}.copyright{border-top:1px solid #ffffff26;margin-top:35px;padding-top:18px;display:flex;justify-content:space-between;color:#aaa69e;font-size:10px}
+.back{font-size:10px;color:var(--muted);border-bottom:1px solid var(--sand);padding-bottom:4px}
+@media(max-width:850px){nav{gap:13px}.hero{grid-template-columns:1fr 1fr}.hero-image{min-height:390px}.categories,.products{grid-template-columns:repeat(2,1fr)}.category img{height:190px}.product img{height:220px}}
+@media(max-width:600px){.shell{width:calc(100% - 30px)}header{height:72px}.logo{font-size:20px}nav{display:none}.tools{gap:9px}.hero{grid-template-columns:1fr;gap:15px;padding:18px 0 38px}.hero-copy{padding:22px 4px 10px}.hero h1{font-size:43px;margin:14px 0}.hero-image{min-height:330px;grid-row:1}.section{padding:40px 0}.section-head{display:block}.section-head p{margin-top:12px}.section-head h2{font-size:24px}.categories{gap:10px}.category{padding:8px 8px 13px}.category img{height:155px}.products{gap:10px}.product{padding:8px}.product img{height:180px}.editorial{grid-template-columns:1fr}.editorial-card{min-height:220px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}.copyright{gap:12px;flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<div class="topline">ارسال سفارش‌ها به سراسر ایران · تجربه‌ای تازه از مراقبت و زیبایی</div>
+<header class="shell">
+ <a class="logo" href="./">DERMA WAY<span>YOUR SKIN. YOUR WAY.</span></a>
+ <nav aria-label="ناوبری اصلی"><a href="#categories">دسته‌بندی‌ها</a><a href="#bestsellers">پرفروش‌ها</a><a href="#brands">برندها</a><a href="#about">درباره ما</a></nav>
+ <div class="tools"><button class="tool" aria-label="جستجو" onclick="document.getElementById('bestsellers').scrollIntoView({behavior:'smooth'})">⌕</button><button class="tool" aria-label="سبد خرید" onclick="alert('سبد خرید در مرحله بعد فعال می‌شود.')">♧</button><a class="back" href="../">بازگشت به MAZAHERI INC. ↗</a></div>
+</header>
+<main class="shell">
+ <section class="hero">
+  <div class="hero-copy"><span class="eyebrow">THE ART OF EVERYDAY CARE</span><h1>مسیر تازه‌ای برای<br>زیبایی و مراقبت.</h1><p>محصولاتی برای مراقبت از پوست، زیبایی و بهداشت روزانه؛ با انتخابی آگاهانه و تجربه‌ای ساده‌تر.</p><div class="actions"><a class="btn" href="#categories">کشف محصولات</a><a class="btn light" href="#about">درباره DERMA WAY</a></div></div>
+  <div class="hero-image" role="img" aria-label="محصولات مراقبت پوست در فضایی مینیمال"><div class="hero-stamp">CARE · BEAUTY · YOU</div></div>
+ </section>
+ <section class="section" id="categories">
+  <div class="section-head"><div><span class="eyebrow">FIND YOUR ROUTINE</span><h2>از کجا شروع کنیم؟</h2></div><p>دسته‌بندی‌های اصلی برای پیدا کردن محصولی که با نیاز روزانه‌ات هماهنگه.</p></div>
+  <div class="categories">
+   <a class="category" href="#bestsellers"><img loading="lazy" src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=80" alt="مراقبت پوست"><strong>مراقبت پوست</strong><span>SKINCARE</span></a>
+   <a class="category" href="#bestsellers"><img loading="lazy" src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=80" alt="آرایشی"><strong>آرایشی</strong><span>MAKEUP</span></a>
+   <a class="category" href="#bestsellers"><img loading="lazy" src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80" alt="مراقبت مو"><strong>مراقبت مو</strong><span>HAIR CARE</span></a>
+   <a class="category" href="#bestsellers"><img loading="lazy" src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=80" alt="بهداشت شخصی"><strong>بهداشت شخصی</strong><span>PERSONAL CARE</span></a>
+  </div>
+ </section>
+ <section class="section" id="bestsellers">
+  <div class="section-head"><div><span class="eyebrow">THE EDIT</span><h2>منتخب‌های DERMA WAY</h2></div><p>ویترین اولیه فروشگاه؛ محصولات و قیمت‌های واقعی بعد از تکمیل کاتالوگ اضافه می‌شن.</p></div>
+  <div class="products">
+   <article class="product"><span class="tag">پیشنهاد ویژه</span><img loading="lazy" src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80" alt="محصول مراقبت پوست"><h3>روتین مراقبت روزانه</h3><p>انتخابی برای شروع یک روتین ساده</p><div class="product-foot"><span>به‌زودی</span><a href="#about">جزئیات بیشتر</a></div></article>
+   <article class="product"><img loading="lazy" src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=80" alt="سرم مراقبت پوست"><h3>سرم‌های پوستی</h3><p>برای مراقبت هدفمند از پوست</p><div class="product-foot"><span>به‌زودی</span><a href="#about">جزئیات بیشتر</a></div></article>
+   <article class="product"><img loading="lazy" src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=80" alt="محصولات آرایشی"><h3>منتخب آرایشی</h3><p>زیبایی با انتخاب‌های روزمره</p><div class="product-foot"><span>به‌زودی</span><a href="#about">جزئیات بیشتر</a></div></article>
+   <article class="product"><img loading="lazy" src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=80" alt="محصول بهداشتی"><h3>مراقبت و بهداشت</h3><p>برای حس خوب هر روز</p><div class="product-foot"><span>به‌زودی</span><a href="#about">جزئیات بیشتر</a></div></article>
+  </div>
+ </section>
+ <section class="brand-strip" id="brands"><span class="eyebrow">A MORE PERSONAL WAY TO CARE</span><h2>YOUR SKIN. YOUR WAY.</h2><p>زیبایی از انتخاب‌های آگاهانه شروع می‌شه.</p></section>
+ <section class="section" id="about">
+  <div class="editorial">
+   <article class="editorial-card"><span class="eyebrow">OUR PHILOSOPHY</span><h3>مراقبت، به سبک خودت.</h3><p>DERMA WAY قراره انتخاب محصولات مراقبتی و زیبایی رو ساده‌تر، شفاف‌تر و لذت‌بخش‌تر کنه.</p><a href="#categories">کشف دنیای DERMA WAY ↗</a></article>
+   <article class="editorial-card"><span class="eyebrow">COMING SOON</span><h3>فروشگاه در حال آماده‌سازی است.</h3><p>به‌زودی محصولات، مشخصات، قیمت‌ها و امکان ثبت سفارش به این صفحه اضافه می‌شن.</p><a href="../">بازگشت به MAZAHERI INC. ↗</a></article>
+  </div>
+ </section>
+</main>
+<footer>
+ <div class="shell">
+  <div class="footer-grid">
+   <div><div class="footer-logo">DERMA WAY</div><p>THE WAY TO BETTER SKIN.<br>مراقبت و زیبایی، با انتخابی که برای تو ساخته شده.</p></div>
+   <div><h4>دسترسی سریع</h4><p><a href="#categories">دسته‌بندی محصولات</a><br><a href="#bestsellers">منتخب‌ها</a><br><a href="#about">درباره ما</a></p></div>
+   <div><h4>پیوند مجموعه</h4><p><a href="../">MAZAHERI INC. — وب‌سایت اصلی</a></p></div>
+  </div>
+  <div class="copyright"><span>© 2026 DERMA WAY</span><span>YOUR SKIN. YOUR WAY.</span></div>
+ </div>
+</footer>
+</body>
+</html>
