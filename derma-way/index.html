@@ -3,95 +3,110 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f3f0ea">
-<title>DERMA WAY — مسیر زیبایی و مراقبت</title>
-<meta name="description" content="DERMA WAY؛ مقصدی برای مراقبت پوست، زیبایی و محصولات بهداشتی. Your Skin. Your Way.">
+<meta name="theme-color" content="#eee9df">
+<title>DERMA WAY — Your Skin. Your Way.</title>
+<meta name="description" content="DERMA WAY؛ تجربه‌ای متفاوت از مراقبت پوست و زیبایی.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
 <style>
-:root{--cream:#f3f0ea;--paper:#fffefa;--sand:#d8cfc0;--taupe:#9a8c7b;--ink:#343631;--muted:#77766f;--line:#e4ded4}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'Vazirmatn',sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}.shell{width:min(1240px,calc(100% - 48px));margin:auto}
-.topline{background:#e8e1d6;text-align:center;padding:8px 15px;font-size:10px;letter-spacing:.12em;color:#6b6258}
-header{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:20px}
-.logo{font:700 25px 'DM Sans',sans-serif;letter-spacing:.18em;white-space:nowrap}.logo span{display:block;font:10px 'DM Sans',sans-serif;letter-spacing:.28em;color:var(--taupe);margin-top:5px}
-nav{display:flex;gap:27px;font-size:12px;color:#625f58}nav a:hover{color:#a18a6b}
-.tools{display:flex;align-items:center;gap:15px}.tool{border:0;background:none;color:var(--ink);font-size:18px;cursor:pointer}
-.hero{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:center;padding:34px 0 62px}
-.hero-copy{padding:35px 3vw 35px 0}.eyebrow{font:600 10px 'DM Sans',sans-serif;letter-spacing:.2em;color:#9b8467;text-transform:uppercase}
-.hero h1{font-size:clamp(38px,5.5vw,68px);line-height:1.25;font-weight:600;margin:22px 0 15px;letter-spacing:-.04em}
-.hero p{font-size:14px;line-height:2.1;color:var(--muted);max-width:440px;margin:0}
-.actions{display:flex;gap:12px;align-items:center;margin-top:27px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;background:var(--ink);color:#fff;font-size:11px;letter-spacing:.04em;border:1px solid var(--ink);transition:.2s}
-.btn:hover{background:#6d6255;border-color:#6d6255;transform:translateY(-2px)}
-.btn.light{background:transparent;color:var(--ink);border-color:#b9ad9d}
-.hero-image{min-height:480px;background:#e2d9cc url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1400&q=85') center/cover no-repeat;position:relative}
-.hero-image:after{content:"";position:absolute;inset:18px;border:1px solid #ffffffaa}
-.hero-stamp{position:absolute;bottom:28px;right:28px;background:#f3f0eaee;padding:17px 20px;font:600 11px 'DM Sans',sans-serif;letter-spacing:.15em}
-.section{padding:58px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:26px}
-.section-head h2{font-size:28px;font-weight:600;margin:8px 0 0}.section-head p{font-size:12px;color:var(--muted);max-width:360px;line-height:1.9;margin:0}
-.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.category{background:var(--paper);padding:12px 12px 18px;text-align:center;transition:.2s}.category:hover{transform:translateY(-4px)}
-.category img{width:100%;height:210px;object-fit:cover;display:block;background:var(--sand)}.category strong{display:block;margin-top:14px;font-size:13px;font-weight:600}.category span{font-size:10px;color:var(--muted)}
-.products{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.product{background:var(--paper);padding:12px;position:relative}.product img{width:100%;height:245px;object-fit:cover;background:#e8e2d9;display:block}.product .tag{position:absolute;top:22px;right:22px;background:#f3f0ea;padding:5px 9px;font-size:9px}
-.product h3{font-size:13px;font-weight:600;margin:14px 0 5px}.product p{font-size:10px;color:var(--muted);margin:0}.product-foot{display:flex;justify-content:space-between;align-items:center;margin-top:15px;font-size:12px}.product-foot a{border-bottom:1px solid var(--taupe);padding-bottom:3px;font-size:10px}
-.brand-strip{background:#e6dfd4;padding:44px 25px;text-align:center;margin:25px 0}.brand-strip h2{font:600 clamp(24px,4vw,40px) 'DM Sans',sans-serif;letter-spacing:.12em;margin:12px 0}.brand-strip p{font-size:12px;color:#777166}
-.editorial{display:grid;grid-template-columns:1fr 1fr;gap:18px}.editorial-card{min-height:260px;padding:30px;background:#d9cfc0;display:flex;flex-direction:column;justify-content:end;align-items:flex-start}.editorial-card:nth-child(2){background:#e8e1d6}.editorial-card h3{font-size:22px;font-weight:600;margin:10px 0}.editorial-card p{font-size:12px;line-height:1.9;color:#6e675e;max-width:360px}.editorial-card a{font-size:11px;border-bottom:1px solid;padding-bottom:4px}
-footer{margin-top:65px;background:#343631;color:#f3f0ea;padding:45px 0 25px}
-.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}.footer-logo{font:700 22px 'DM Sans';letter-spacing:.16em}.footer p,.footer a{font-size:11px;color:#c9c4bb;line-height:2}.footer h4{font-size:12px;font-weight:600}.copyright{border-top:1px solid #ffffff26;margin-top:35px;padding-top:18px;display:flex;justify-content:space-between;color:#aaa69e;font-size:10px}
-.back{font-size:10px;color:var(--muted);border-bottom:1px solid var(--sand);padding-bottom:4px}
-@media(max-width:850px){nav{gap:13px}.hero{grid-template-columns:1fr 1fr}.hero-image{min-height:390px}.categories,.products{grid-template-columns:repeat(2,1fr)}.category img{height:190px}.product img{height:220px}}
-@media(max-width:600px){.shell{width:calc(100% - 30px)}header{height:72px}.logo{font-size:20px}nav{display:none}.tools{gap:9px}.hero{grid-template-columns:1fr;gap:15px;padding:18px 0 38px}.hero-copy{padding:22px 4px 10px}.hero h1{font-size:43px;margin:14px 0}.hero-image{min-height:330px;grid-row:1}.section{padding:40px 0}.section-head{display:block}.section-head p{margin-top:12px}.section-head h2{font-size:24px}.categories{gap:10px}.category{padding:8px 8px 13px}.category img{height:155px}.products{gap:10px}.product{padding:8px}.product img{height:180px}.editorial{grid-template-columns:1fr}.editorial-card{min-height:220px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}.copyright{gap:12px;flex-wrap:wrap}}
+:root{--cream:#eee9df;--paper:#faf8f3;--ink:#343a32;--muted:#77796f;--sage:#a9b5a0;--sage-dark:#697d68;--rose:#d9b8ad;--line:#d9d3c8;--accent:#d8b7aa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'Vazirmatn',sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}
+.topline{height:30px;background:#e4ded2;text-align:center;padding:5px 12px;font-size:10px;letter-spacing:.08em;color:#68685e}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;z-index:20;border-bottom:1px solid #d9d3c8}
+.shell{width:min(1320px,calc(100% - 56px));margin:auto}.logo{font:800 25px 'DM Sans',sans-serif;letter-spacing:.17em;white-space:nowrap;line-height:1}.logo small{display:block;font:9px 'DM Sans',sans-serif;letter-spacing:.25em;color:#8b8b7d;margin-top:7px}
+nav{display:flex;gap:28px;font-size:12px;color:#66685f}nav a{transition:.2s}nav a:hover{color:#9a7668}.tools{display:flex;align-items:center;gap:16px}.tool{border:0;background:none;color:var(--ink);font-size:19px;cursor:pointer}
+.hero{min-height:calc(100svh - 112px);position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,#dce2d4 0%,#e8e5da 40%,#eee9df 76%);display:flex;align-items:center}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff85;border-radius:50%;pointer-events:none;z-index:-1}.hero:before{width:650px;height:650px;left:calc(50% - 325px);top:calc(50% - 325px)}.hero:after{width:850px;height:850px;left:calc(50% - 425px);top:calc(50% - 425px);opacity:.5}
+.hero-inner{width:min(1320px,calc(100% - 56px));margin:auto;min-height:calc(100svh - 112px);display:grid;grid-template-columns:1fr 1.15fr 1fr;align-items:center;position:relative}
+.copy{z-index:5;padding:40px 0}.eyebrow{font:700 10px 'DM Sans',sans-serif;letter-spacing:.2em;color:#8b8d7e;text-transform:uppercase}.copy h1{font-size:clamp(42px,5vw,70px);font-weight:600;line-height:1.35;margin:20px 0 14px;letter-spacing:-.04em}.copy p{font-size:13px;line-height:2.1;color:#77796f;max-width:330px}.actions{display:flex;align-items:center;gap:12px;margin-top:25px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:13px 20px;background:#384238;color:#fff;border:1px solid #384238;font-size:11px;cursor:pointer;transition:.25s}.btn:hover{background:#647563;transform:translateY(-3px)}.btn span{font-size:17px;color:#e4cfc5}.text-link{font-size:11px;border-bottom:1px solid #a9a495;padding-bottom:4px;color:#6d7067}
+.center-stage{height:min(690px,80vh);min-height:500px;position:relative;display:grid;place-items:center;perspective:1200px;z-index:2}.halo{position:absolute;width:min(34vw,440px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff9 0%,#d8dfd0a6 43%,#c9d2c400 72%);filter:blur(8px)}
+.product-3d{width:270px;height:480px;position:relative;transform-style:preserve-3d;will-change:transform;filter:drop-shadow(25px 35px 25px #60675b38);animation:productFloat 5.5s ease-in-out infinite;z-index:3}
+.bottle{position:absolute;inset:0;transform-style:preserve-3d}
+.bottle-body{position:absolute;left:50%;top:92px;transform:translateX(-50%);width:188px;height:310px;border-radius:42px 42px 34px 34px;background:linear-gradient(90deg,#899b83 0%,#d4ddc9 12%,#f2f1e7 31%,#fffdf3 51%,#c5d1bd 77%,#71856f 100%);box-shadow:inset 10px 0 18px #fff9,inset -13px 0 18px #52664d42,0 12px 25px #52604d25;transform:translateZ(0);overflow:hidden}
+.bottle-body:before{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 18%,#ffffff9c 32%,transparent 47%,#52664d12 75%);border-radius:inherit}
+.bottle-neck{position:absolute;top:57px;left:50%;transform:translateX(-50%);width:78px;height:62px;background:linear-gradient(90deg,#82967b,#f5f4e9 35%,#d4ddc9 70%,#71856b);border-radius:12px 12px 5px 5px;box-shadow:inset 5px 0 8px #fff8}
+.bottle-cap{position:absolute;top:25px;left:50%;transform:translateX(-50%);width:88px;height:46px;border-radius:9px 9px 5px 5px;background:repeating-linear-gradient(90deg,#aebba4 0 4px,#dce2d5 4px 7px);box-shadow:inset 0 6px 8px #fff9,0 5px 9px #65745c45}
+.bottle-shoulder{position:absolute;top:77px;left:50%;transform:translateX(-50%);width:190px;height:62px;border-radius:50% 50% 8px 8px;background:linear-gradient(90deg,#82977b,#f5f3e8 40%,#d4ddca 75%,#74876e);clip-path:polygon(0 100%,9% 30%,27% 0,73% 0,91% 30%,100% 100%)}
+.label-panel{position:absolute;left:50%;top:205px;transform:translateX(-50%) translateZ(4px);width:156px;text-align:center;color:#455342;z-index:4}
+.label-line{width:28px;height:1px;background:#a5aa94;margin:0 auto 13px}.label-brand{font:700 14px 'DM Sans',sans-serif;letter-spacing:.18em}.label-kind{font:500 9px 'DM Sans',sans-serif;letter-spacing:.18em;margin-top:18px;color:#7e8976}.label-name{font:600 19px 'Vazirmatn',sans-serif;margin-top:8px}.label-detail{font:9px 'DM Sans',sans-serif;letter-spacing:.1em;margin-top:9px;color:#8b927f}.label-mark{width:38px;height:38px;border:1px solid #aab29e;border-radius:50%;margin:16px auto 0;display:grid;place-items:center;font:12px 'DM Sans';color:#6b7b65}
+.base-shadow{position:absolute;bottom:15px;left:50%;width:210px;height:35px;transform:translateX(-50%);background:#65715d32;filter:blur(16px);border-radius:50%}
+.orbit{position:absolute;width:420px;height:420px;border:1px solid #ffffffa8;border-radius:50%;transform:rotateX(68deg) rotateZ(-24deg);z-index:1}.orbit.two{width:510px;height:510px;transform:rotateX(70deg) rotateZ(34deg);opacity:.5}
+.float-object{position:absolute;z-index:4;transform-style:preserve-3d;filter:drop-shadow(8px 13px 10px #59614c26);animation:drift 7s ease-in-out infinite}
+.sphere{width:56px;height:56px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff 0%,#d8dfd0 18%,#a6b69b 48%,#71846c 100%);box-shadow:inset -8px -8px 16px #465b4430}
+.sphere.s2{width:34px;height:34px;background:radial-gradient(circle at 30% 25%,#fff,#e4c9bd 25%,#c28f80 75%)}
+.ring{width:95px;height:95px;border:1px solid #a6b29a;border-radius:50%;transform:rotateX(65deg) rotateY(25deg)}
+.f1{top:17%;left:17%}.f2{top:65%;left:13%;animation-delay:-2s}.f3{top:23%;right:12%;animation-delay:-3s}.f4{bottom:13%;right:17%;animation-delay:-4s}.f5{top:49%;right:7%;animation-delay:-1s}
+.right-copy{z-index:5;justify-self:end;text-align:left;direction:ltr;padding:40px 0}.right-copy .mini{font:600 10px 'DM Sans';letter-spacing:.2em;color:#8b8d7e}.right-copy h2{font:500 clamp(35px,4vw,58px) 'DM Sans',sans-serif;line-height:1.1;letter-spacing:-.06em;margin:15px 0}.right-copy h2 em{font-family:'Vazirmatn';font-style:normal;font-weight:400;letter-spacing:0}.right-copy p{font-size:11px;color:#77796f;max-width:230px;line-height:1.9;margin-left:auto}
+.flavor-picker{display:flex;gap:12px;justify-content:flex-start;margin-top:28px;direction:ltr}.flavor{width:94px;padding:10px 9px 12px;border:1px solid #ffffffc9;background:#ffffff45;backdrop-filter:blur(12px);cursor:pointer;text-align:center;transition:.3s;color:#4b5548}.flavor:hover,.flavor.active{background:#fff9;border-color:#87977e;transform:translateY(-5px)}.swatch{width:38px;height:38px;border-radius:50%;margin:0 auto 9px;background:radial-gradient(circle at 30% 25%,#fff,#b7c8ac 45%,#758a6d);box-shadow:inset -5px -5px 10px #53634c35,0 5px 10px #66715a22}.flavor:nth-child(2) .swatch{background:radial-gradient(circle at 30% 25%,#fff,#e4cfc2 40%,#bb8d7c)}.flavor strong{font:600 10px 'DM Sans';display:block}.flavor small{font-size:9px;color:#85877d;display:block;margin-top:4px}
+.scroll-note{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);font:9px 'DM Sans';letter-spacing:.18em;color:#8b8d7e;z-index:8;display:flex;align-items:center;gap:10px}.scroll-note:after{content:"";width:35px;height:1px;background:#a6a99b}
+.particle{position:absolute;width:5px;height:5px;border-radius:50%;background:#fff;box-shadow:0 0 12px #fff;opacity:.7;animation:rise 8s linear infinite;z-index:0}
+@keyframes productFloat{0%,100%{translate:0 0}50%{translate:0 -17px}}@keyframes drift{0%,100%{translate:0 0;rotate:0deg}50%{translate:12px -18px;rotate:10deg}}@keyframes rise{0%{translate:0 40px;opacity:0}15%{opacity:.7}100%{translate:35px -100vh;opacity:0}}
+.section{padding:80px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}.section-head h2{font-size:29px;font-weight:600;margin:9px 0}.section-head p{font-size:12px;line-height:1.9;color:var(--muted);max-width:390px}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.product-card{background:var(--paper);padding:13px;transition:.3s}.product-card:hover{transform:translateY(-6px);box-shadow:0 18px 35px #4a51401a}.product-photo{height:250px;display:grid;place-items:center;background:linear-gradient(145deg,#e4e6dc,#f4f0e8);overflow:hidden}.product-photo img{width:100%;height:100%;object-fit:cover}.product-card h3{font-size:13px;margin:15px 0 5px}.product-card p{font-size:10px;color:var(--muted);margin:0}.product-foot{display:flex;justify-content:space-between;margin-top:16px;font-size:11px}.product-foot a{border-bottom:1px solid #a9a495;padding-bottom:3px}
+.brand-strip{background:#e2ded2;padding:55px 25px;text-align:center;margin:15px 0 70px}.brand-strip h2{font:700 clamp(25px,4vw,42px) 'DM Sans';letter-spacing:.14em;margin:13px 0}.brand-strip p{font-size:12px;color:#77796f}
+footer{background:#343a32;color:#f1eee6;padding:45px 0 24px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}.footer-logo{font:800 22px 'DM Sans';letter-spacing:.16em}.footer-grid p,.footer-grid a{font-size:11px;color:#c9c9bd;line-height:2}.footer-grid h4{font-size:12px}.copyright{border-top:1px solid #ffffff26;margin-top:30px;padding-top:18px;display:flex;justify-content:space-between;font:10px 'DM Sans';color:#aaa99e}
+@media(max-width:1000px){.hero-inner{grid-template-columns:.9fr 1.1fr}.right-copy{position:absolute;right:0;bottom:10px;display:flex;align-items:center;gap:18px;text-align:right}.right-copy h2{font-size:27px;margin:0}.right-copy p{display:none}.flavor-picker{margin:0}.center-stage{grid-column:2;grid-row:1}.copy{grid-column:1;grid-row:1}.product-3d{scale:.85}}
+@media(max-width:680px){.shell,.hero-inner{width:calc(100% - 30px)}header{height:68px}.logo{font-size:20px}nav{display:none}.hero{min-height:850px;align-items:start}.hero-inner{min-height:850px;display:flex;flex-direction:column;justify-content:flex-start}.copy{order:1;padding:35px 0 0;text-align:center}.copy h1{font-size:39px;margin:12px 0}.copy p{margin:auto;font-size:12px}.actions{justify-content:center;margin-top:17px}.center-stage{order:2;width:100%;height:440px;min-height:440px;margin-top:-3px}.product-3d{scale:.72;transform-origin:center center}.halo{width:300px}.orbit{width:300px;height:300px}.orbit.two{width:370px;height:370px}.right-copy{order:3;position:relative;right:auto;bottom:auto;width:100%;display:flex;flex-direction:column;align-items:center;gap:12px;padding:0 0 55px}.right-copy h2{font-size:27px}.flavor-picker{justify-content:center}.scroll-note{display:none}.f1{left:4%;top:38%}.f3{right:4%;top:40%}.f4{right:9%;bottom:20%}.f5{right:3%;top:65%}.section{padding:50px 0}.section-head{display:block}.section-head p{margin-top:10px}.products{grid-template-columns:repeat(2,1fr);gap:10px}.product-photo{height:175px}.product-card{padding:8px}.brand-strip{margin-bottom:45px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}.copyright{flex-wrap:wrap;gap:10px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<div class="topline">ارسال سفارش‌ها به سراسر ایران · تجربه‌ای تازه از مراقبت و زیبایی</div>
+<div class="topline">تجربه‌ای تازه از مراقبت پوست و زیبایی · YOUR SKIN. YOUR WAY.</div>
 <header class="shell">
- <a class="logo" href="./">DERMA WAY<span>YOUR SKIN. YOUR WAY.</span></a>
- <nav aria-label="ناوبری اصلی"><a href="#categories">دسته‌بندی‌ها</a><a href="#bestsellers">پرفروش‌ها</a><a href="#brands">برندها</a><a href="#about">درباره ما</a></nav>
- <div class="tools"><button class="tool" aria-label="جستجو" onclick="document.getElementById('bestsellers').scrollIntoView({behavior:'smooth'})">⌕</button><button class="tool" aria-label="سبد خرید" onclick="alert('سبد خرید در مرحله بعد فعال می‌شود.')">♧</button><a class="back" href="../">بازگشت به MAZAHERI INC. ↗</a></div>
+<a class="logo" href="./">DERMA WAY<small>THE WAY TO BETTER SKIN</small></a>
+<nav><a href="#collection">محصولات</a><a href="#routine">روتین مراقبت</a><a href="#about">داستان ما</a></nav>
+<div class="tools"><button class="tool" aria-label="جستجو" onclick="document.getElementById('collection').scrollIntoView({behavior:'smooth'})">⌕</button><button class="tool" aria-label="سبد خرید" onclick="alert('امکان خرید آنلاین در مرحله بعد فعال می‌شود.')">♧</button></div>
 </header>
-<main class="shell">
- <section class="hero">
-  <div class="hero-copy"><span class="eyebrow">THE ART OF EVERYDAY CARE</span><h1>مسیر تازه‌ای برای<br>زیبایی و مراقبت.</h1><p>محصولاتی برای مراقبت از پوست، زیبایی و بهداشت روزانه؛ با انتخابی آگاهانه و تجربه‌ای ساده‌تر.</p><div class="actions"><a class="btn" href="#categories">کشف محصولات</a><a class="btn light" href="#about">درباره DERMA WAY</a></div></div>
-  <div class="hero-image" role="img" aria-label="محصولات مراقبت پوست در فضایی مینیمال"><div class="hero-stamp">CARE · BEAUTY · YOU</div></div>
- </section>
- <section class="section" id="categories">
-  <div class="section-head"><div><span class="eyebrow">FIND YOUR ROUTINE</span><h2>از کجا شروع کنیم؟</h2></div><p>دسته‌بندی‌های اصلی برای پیدا کردن محصولی که با نیاز روزانه‌ات هماهنگه.</p></div>
-  <div class="categories">
-   <a class="category" href="#bestsellers"><img loading="lazy" src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=80" alt="مراقبت پوست"><strong>مراقبت پوست</strong><span>SKINCARE</span></a>
-   <a class="category" href="#bestsellers"><img loading="lazy" src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=80" alt="آرایشی"><strong>آرایشی</strong><span>MAKEUP</span></a>
-   <a class="category" href="#bestsellers"><img loading="lazy" src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80" alt="مراقبت مو"><strong>مراقبت مو</strong><span>HAIR CARE</span></a>
-   <a class="category" href="#bestsellers"><img loading="lazy" src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=80" alt="بهداشت شخصی"><strong>بهداشت شخصی</strong><span>PERSONAL CARE</span></a>
-  </div>
- </section>
- <section class="section" id="bestsellers">
-  <div class="section-head"><div><span class="eyebrow">THE EDIT</span><h2>منتخب‌های DERMA WAY</h2></div><p>ویترین اولیه فروشگاه؛ محصولات و قیمت‌های واقعی بعد از تکمیل کاتالوگ اضافه می‌شن.</p></div>
-  <div class="products">
-   <article class="product"><span class="tag">پیشنهاد ویژه</span><img loading="lazy" src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80" alt="محصول مراقبت پوست"><h3>روتین مراقبت روزانه</h3><p>انتخابی برای شروع یک روتین ساده</p><div class="product-foot"><span>به‌زودی</span><a href="#about">جزئیات بیشتر</a></div></article>
-   <article class="product"><img loading="lazy" src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=80" alt="سرم مراقبت پوست"><h3>سرم‌های پوستی</h3><p>برای مراقبت هدفمند از پوست</p><div class="product-foot"><span>به‌زودی</span><a href="#about">جزئیات بیشتر</a></div></article>
-   <article class="product"><img loading="lazy" src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=80" alt="محصولات آرایشی"><h3>منتخب آرایشی</h3><p>زیبایی با انتخاب‌های روزمره</p><div class="product-foot"><span>به‌زودی</span><a href="#about">جزئیات بیشتر</a></div></article>
-   <article class="product"><img loading="lazy" src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=80" alt="محصول بهداشتی"><h3>مراقبت و بهداشت</h3><p>برای حس خوب هر روز</p><div class="product-foot"><span>به‌زودی</span><a href="#about">جزئیات بیشتر</a></div></article>
-  </div>
- </section>
- <section class="brand-strip" id="brands"><span class="eyebrow">A MORE PERSONAL WAY TO CARE</span><h2>YOUR SKIN. YOUR WAY.</h2><p>زیبایی از انتخاب‌های آگاهانه شروع می‌شه.</p></section>
- <section class="section" id="about">
-  <div class="editorial">
-   <article class="editorial-card"><span class="eyebrow">OUR PHILOSOPHY</span><h3>مراقبت، به سبک خودت.</h3><p>DERMA WAY قراره انتخاب محصولات مراقبتی و زیبایی رو ساده‌تر، شفاف‌تر و لذت‌بخش‌تر کنه.</p><a href="#categories">کشف دنیای DERMA WAY ↗</a></article>
-   <article class="editorial-card"><span class="eyebrow">COMING SOON</span><h3>فروشگاه در حال آماده‌سازی است.</h3><p>به‌زودی محصولات، مشخصات، قیمت‌ها و امکان ثبت سفارش به این صفحه اضافه می‌شن.</p><a href="../">بازگشت به MAZAHERI INC. ↗</a></article>
-  </div>
- </section>
+<main>
+<section class="hero" id="home">
+<div class="hero-inner">
+<div class="copy"><span class="eyebrow">THE ART OF SKINCARE</span><h1>زیبایی،<br>در حرکتِ تو.</h1><p>محصولات مراقبت پوست با تجربه‌ای متفاوت؛ دنیایی از لطافت، تعادل و انتخاب آگاهانه، درست به سبک خودت.</p><div class="actions"><a class="btn" href="#collection">کشف محصولات <span>↙</span></a><a class="text-link" href="#about">دنیای DERMA WAY</a></div></div>
+<div class="center-stage" id="stage">
+<div class="halo"></div><div class="orbit"></div><div class="orbit two"></div>
+<div class="float-object sphere f1"></div><div class="float-object sphere s2 f2"></div><div class="float-object ring f3"></div><div class="float-object sphere s2 f4"></div><div class="float-object sphere f5"></div>
+<div class="base-shadow"></div>
+<div class="product-3d" id="product3d">
+<div class="bottle" id="bottle">
+<div class="bottle-cap"></div><div class="bottle-neck"></div><div class="bottle-shoulder"></div><div class="bottle-body"></div>
+<div class="label-panel"><div class="label-line"></div><div class="label-brand">DERMA WAY</div><div class="label-kind" id="labelKind">DAILY SKINCARE</div><div class="label-name" id="labelName">Hydra Glow</div><div class="label-detail" id="labelDetail">HYDRATING SERUM · 30 ML</div><div class="label-mark">DW</div></div>
+</div></div></div>
+<div class="right-copy"><span class="mini">MEET YOUR NEW ROUTINE</span><h2><em id="rightTitle">Hydra</em><br>Essentials.</h2><p id="rightDesc">آبرسانی عمیق، بافتی سبک و حس طراوت برای هر روز.</p><div class="flavor-picker"><button class="flavor active" data-product="hydra"><span class="swatch"></span><strong>HYDRA GLOW</strong><small>آبرسان</small></button><button class="flavor" data-product="rose"><span class="swatch"></span><strong>ROSE ELIXIR</strong><small>روشن‌کننده</small></button></div></div>
+</div><div class="scroll-note">SCROLL TO EXPLORE</div>
+</section>
+<section class="section shell" id="collection"><div class="section-head"><div><span class="eyebrow">THE DERMA EDIT</span><h2>انتخاب‌های مراقبت تو</h2></div><p>ویترین اولیه محصولات DERMA WAY؛ اطلاعات و محصولات واقعی در مرحله تکمیل فروشگاه اضافه خواهند شد.</p></div>
+<div class="products">
+<article class="product-card"><div class="product-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80" alt="محصول مراقبت پوست"></div><h3>روتین آبرسان روزانه</h3><p>سبک، لطیف و مناسب استفاده روزمره</p><div class="product-foot"><span>به‌زودی</span><a href="#about">جزئیات</a></div></article>
+<article class="product-card"><div class="product-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=80" alt="سرم پوستی"></div><h3>سرم مراقبت پوست</h3><p>مراقبت هدفمند با انتخابی آگاهانه</p><div class="product-foot"><span>به‌زودی</span><a href="#about">جزئیات</a></div></article>
+<article class="product-card"><div class="product-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=80" alt="محصولات آرایشی"></div><h3>منتخب آرایشی</h3><p>زیبایی با انتخاب‌های روزمره</p><div class="product-foot"><span>به‌زودی</span><a href="#about">جزئیات</a></div></article>
+<article class="product-card"><div class="product-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=80" alt="محصول بهداشتی"></div><h3>مراقبت و بهداشت</h3><p>برای حس خوب هر روز</p><div class="product-foot"><span>به‌زودی</span><a href="#about">جزئیات</a></div></article>
+</div></section>
+<section class="brand-strip shell" id="routine"><span class="eyebrow">A MORE PERSONAL WAY TO CARE</span><h2>YOUR SKIN. YOUR WAY.</h2><p>زیبایی از انتخاب‌های آگاهانه شروع می‌شه.</p></section>
 </main>
-<footer>
- <div class="shell">
-  <div class="footer-grid">
-   <div><div class="footer-logo">DERMA WAY</div><p>THE WAY TO BETTER SKIN.<br>مراقبت و زیبایی، با انتخابی که برای تو ساخته شده.</p></div>
-   <div><h4>دسترسی سریع</h4><p><a href="#categories">دسته‌بندی محصولات</a><br><a href="#bestsellers">منتخب‌ها</a><br><a href="#about">درباره ما</a></p></div>
-   <div><h4>پیوند مجموعه</h4><p><a href="../">MAZAHERI INC. — وب‌سایت اصلی</a></p></div>
-  </div>
-  <div class="copyright"><span>© 2026 DERMA WAY</span><span>YOUR SKIN. YOUR WAY.</span></div>
- </div>
-</footer>
+<footer id="about"><div class="shell"><div class="footer-grid"><div><div class="footer-logo">DERMA WAY</div><p>THE WAY TO BETTER SKIN.<br>مراقبت و زیبایی، با انتخابی که برای تو ساخته شده.</p></div><div><h4>دسترسی سریع</h4><p><a href="#collection">محصولات</a><br><a href="#routine">روتین مراقبت</a><br><a href="#home">بازگشت به بالا</a></p></div><div><h4>پیوند مجموعه</h4><p><a href="../">MAZAHERI INC. — وب‌سایت اصلی</a></p></div></div><div class="copyright"><span>© 2026 DERMA WAY</span><span>YOUR SKIN. YOUR WAY.</span></div></div></footer>
+<script>
+const productData={
+hydra:{name:'Hydra Glow',kind:'DAILY SKINCARE',detail:'HYDRATING SERUM · 30 ML',title:'Hydra',desc:'آبرسانی عمیق، بافتی سبک و حس طراوت برای هر روز.',body:['#899b83','#d4ddc9','#f2f1e7','#71856f'],accent:'#a9b5a0'},
+rose:{name:'Rose Elixir',kind:'RADIANCE CARE',detail:'GLOW SERUM · 30 ML',title:'Rose',desc:'درخشش لطیف و حس تازگی؛ یک انتخاب ظریف برای روتین مراقبت تو.',body:['#b68c80','#e7cfc4','#fff4ed','#9b6f64'],accent:'#d9b8ad'}
+};
+const model=document.getElementById('product3d'), bottle=document.getElementById('bottle');
+let active='hydra', targetX=0,targetY=0,currentX=0,currentY=0, switching=false;
+document.addEventListener('pointermove',e=>{targetX=(e.clientX/innerWidth-.5)*22;targetY=(e.clientY/innerHeight-.5)*-18});
+function frame(){currentX+=(targetX-currentX)*.06;currentY+=(targetY-currentY)*.06;if(!switching)model.style.transform='rotateY('+currentX+'deg) rotateX('+currentY+'deg)';requestAnimationFrame(frame)}frame();
+document.querySelectorAll('.flavor').forEach(btn=>btn.addEventListener('click',()=>{
+const key=btn.dataset.product;if(key===active||switching)return;switching=true;
+document.querySelectorAll('.flavor').forEach(x=>x.classList.toggle('active',x===btn));
+const d=productData[key];
+if(window.gsap){
+gsap.timeline({onComplete:()=>{active=key;switching=false}})
+.to(model,{scale:.72,rotationY:currentX+360,opacity:.35,duration:.42,ease:'power2.in'})
+.add(()=>{document.getElementById('labelName').textContent=d.name;document.getElementById('labelKind').textContent=d.kind;document.getElementById('labelDetail').textContent=d.detail;document.getElementById('rightTitle').textContent=d.title;document.getElementById('rightDesc').textContent=d.desc;document.querySelector('.bottle-body').style.background='linear-gradient(90deg,'+d.body[0]+' 0%,'+d.body[1]+' 18%,'+d.body[2]+' 48%,#fffdf3 55%,'+d.body[1]+' 78%,'+d.body[3]+' 100%)';document.querySelector('.bottle-neck').style.background='linear-gradient(90deg,'+d.body[0]+',#f5f4e9 40%,'+d.body[1]+')';document.querySelector('.bottle-shoulder').style.background='linear-gradient(90deg,'+d.body[0]+',#f5f3e8 40%,'+d.body[1]+')';document.querySelector('.halo').style.background='radial-gradient(circle,'+d.accent+'88 0%,#d8dfd0a6 43%,transparent 72%)';})
+.to(model,{scale:1,rotationY:currentX+720,opacity:1,duration:.8,ease:'back.out(1.4)'});
+}else{document.getElementById('labelName').textContent=d.name;document.getElementById('labelKind').textContent=d.kind;document.getElementById('labelDetail').textContent=d.detail;document.getElementById('rightTitle').textContent=d.title;document.getElementById('rightDesc').textContent=d.desc;active=key;switching=false}
+}));
+const stage=document.getElementById('stage');
+for(let i=0;i<24;i++){const p=document.createElement('i');p.className='particle';p.style.left=Math.random()*100+'%';p.style.top=Math.random()*100+'%';p.style.animationDelay=(-Math.random()*9)+'s';p.style.animationDuration=(6+Math.random()*8)+'s';p.style.opacity=(.15+Math.random()*.55);stage.appendChild(p)}
+</script>
 </body>
 </html>
